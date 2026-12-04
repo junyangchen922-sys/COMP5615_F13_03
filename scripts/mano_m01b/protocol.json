@@ -1,0 +1,50 @@
+{
+  "experiment": "M01-B-dual-init-v0.1",
+  "model": "MANO_RIGHT for both sides; left inputs reflected once, outputs reflected once",
+  "betas": [0,0,0,0,0,0,0,0,0,0],
+  "projection": "scaled orthographic, no depth translation or perspective focal variable",
+  "observation": "fresh raw MediaPipe normalized landmarks, not user edits",
+  "relative_z_use": "common root and B-P direction seed only, image-width-normalized pseudo coordinates; excluded from all residuals",
+  "confidence": "no per-landmark confidence fabricated; all manual observation weights=1; occlusion unknown",
+  "observation_sigma_span": 0.03,
+  "minimum_sigma_px": 2.0,
+  "robust_delta": 2.0,
+  "prior_flex": 0.02,
+  "prior_spread": 0.08,
+  "prior_roll": 0.10,
+  "rom_weight": 2.0,
+  "rom_sigma_degrees": 5.0,
+  "root_prior": 0.10,
+  "scale_prior": 0.15,
+  "collision_weight": 0.6,
+  "collision_sigma_native": 0.003,
+  "collision_tolerance_native": 0.001,
+  "collision_radius_factor": 0.75,
+  "max_nfev": 100,
+  "ftol": 0.00001,
+  "xtol": 0.00001,
+  "gtol": 0.00001,
+  "evaluation": {
+    "fit_rms_span_max": 0.08,
+    "fit_max_span_max": 0.20,
+    "rom_violation_degrees_max": 3.0,
+    "noise_pose_change_degrees_flag": 25,
+    "geometry_gate": "actual-mesh cross-finger intersections and visible semantic errors require review; counts alone never pass",
+    "acceptance": "numerical convergence, fit gates, naturalness and product readiness reported separately"
+  },
+  "sampling": {
+    "development_synthetic": ["right_open", "right_index_medium"],
+    "heldout_synthetic": ["right_asymmetric"],
+    "real": ["E_05", "F_05", "open_A0"],
+    "heldout_real": ["open_A0"],
+    "policy": "no real per-sample tuning; shared parameter change requires both routes rerun"
+  },
+  "stability": {
+    "samples": ["E_05/00_right", "E_05/01_left"],
+    "noise_seeds": [9109,9110,9111],
+    "noise_sigma_pixels": 1.0,
+    "drag_sequence": [{"landmark":8,"delta_pixels":[8,-6]}, {"landmark":4,"delta_pixels":[-6,6]}],
+    "resume": "reload complete current pose after each edit; no HaMeR calls"
+  },
+  "publication_ready": false
+}

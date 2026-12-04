@@ -1,0 +1,14 @@
+{
+ "experiment":"M02-v0.1",
+ "publication_ready":false,
+ "source_policy":"Freeze after reviewing saved shaded evidence, before either route. No pose or shape changes.",
+ "cases":[
+  {"id":"open","source":"output/mano-m01ah/real-v01/E_05/01_left/left_AH2.npz","parameters":"output/mano-m01ah/real-v01/E_05/01_left/parameters.json","photo":"output/mano-m01ah/real-v01/E_05/photo.png","side":"left","route":"AH2","generate":true,"known_issues":["individual scale/projection differs from photograph","thumb-base native crease/groove","another hand intrudes near index in photo; isolated-hand output, no contact claim"]},
+  {"id":"point","source":"output/mano-m01ah/real-v01/E_05/00_right/right_AH2.npz","parameters":"output/mano-m01ah/real-v01/E_05/00_right/parameters.json","photo":"output/mano-m01ah/real-v01/E_05/photo.png","side":"right","route":"AH2","generate":true,"known_issues":["native inner-joint folds and faceted knuckles","thumb/folded-digit overlaps require review","isolated hand; no interhand contact validation"]},
+  {"id":"stress","source":"output/mano-m01b/real-v01/F_05/01_right/B-H/solved.npz","parameters":"output/mano-m01b/real-v01/F_05/01_right/B-H/solved.json","photo":"output/mano-m01ah/real-v01/F_05/photo.png","side":"right","route":"B-H solved, frozen M01-B","generate":false,"known_issues":["known actual cross-finger intersection with zero old proxy residual","failure diagnosis only, not a correct 3D constraint"]}
+ ],
+ "render":{"canvas":512,"raster_size":1024,"crop_margin":1.18,"outer_width":1.8,"structure_width":1.2,"minimum_structure_length":2.0,"no_skin_details_reason":"No MANO-validated palm/nail surface anchors; no old-topology transfer or generic fallback","visibility":"Per-pixel frontmost triangle ownership; no global hand ordering","fit_error_canvas":0.3},
+ "trace":{"version":"m02-bounded-periodic-cubic-v01","threshold":200,"min_component_pixels":3,"isoline_sampling":4,"boundary_error_pixels":0.55,"smoothing_rms_pixels":0.32,"viewbox":512,"gap_policy":"No morphology; preserve components/holes and bound sampled geometry error; reject/fallback explicitly"},
+ "generation":{"model":"qwen-image-2.0-pro-2026-06-22","region":"singapore","n":1,"max_total_images":2,"selected":["open","point"],"no_retry_after_post":true,"free_quota_only":true,"status":"awaiting_current_account_confirmation","extra_photo_information":true,"hard_geometry_constraint":false},
+ "evaluation":{"not_anatomy_guarantee":true,"criteria":["gesture/hand identity and visible digit ownership","folded-digit separations","palm/back interpretation","curve quality and retained variable ink width","PNG to SVG losses","local overlap errors"],"crops":"Fixed from projected geometry before generation; no generated-image-specific recropping","no_generated_mask_clipping":true}
+}

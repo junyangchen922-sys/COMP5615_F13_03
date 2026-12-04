@@ -1,0 +1,25 @@
+Fingerspelling Asset Generator — Third-Party Notices
+====================================================
+
+This distribution includes unmodified third-party runtime components. Copyright
+and license terms remain with their respective authors. License texts and package
+metadata are included within the onedir distribution where supplied upstream.
+
+Core runtime components
+-----------------------
+MediaPipe (Apache License 2.0): https://github.com/google-ai-edge/mediapipe
+OpenCV (Apache License 2.0): https://opencv.org/license/
+NumPy (BSD 3-Clause): https://numpy.org/doc/stable/license.html
+PySide6 / Qt for Python (LGPLv3/GPL/commercial): https://doc.qt.io/qtforpython/licenses.html
+PyVista (MIT): https://github.com/pyvista/pyvista
+PyVistaQt (MIT): https://github.com/pyvista/pyvistaqt
+VTK (BSD 3-Clause): https://vtk.org/about/
+jsonschema (MIT): https://github.com/python-jsonschema/jsonschema
+
+Model assets
+------------
+MediaPipe Hand Landmarker and Pose Landmarker model files are distributed under
+the terms published with MediaPipe model assets. The application reports their
+SHA-256 hashes in release acceptance records.
+
+The project itself does not grant rights beyond the licenses of these components.

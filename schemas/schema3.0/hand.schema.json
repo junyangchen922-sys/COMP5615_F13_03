@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Schema 3.0 hand document",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "type", "handedness", "data_status", "coordinate_system", "landmarks"],
+  "properties": {
+    "schema_version": {"const": "3.0"},
+    "type": {"const": "mediapipe_hand"},
+    "handedness": {"type": "string"},
+    "data_status": {"enum": ["detected", "default"]},
+    "coordinate_system": {"$ref": "#/$defs/coordinateSystem"},
+    "landmarks": {"type": "array", "items": {"$ref": "#/$defs/landmark"}},
+    "metadata": {"type": "object"}
+  },
+  "$defs": {
+    "coordinateSystem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["space", "frame", "units", "origin", "x_axis", "y_axis", "z_axis", "axis_handedness"],
+      "properties": {
+        "space": {"const": "world"},
+        "frame": {"const": "signer_world_v1"},
+        "units": {"const": "meter"},
+        "origin": {"const": "midpoint(left_hip,right_hip)"},
+        "x_axis": {"const": "signer_right"},
+        "y_axis": {"const": "up"},
+        "z_axis": {"const": "away_from_viewer"},
+        "axis_handedness": {"const": "right-handed"}
+      }
+    },
+    "landmark": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "x", "y", "z"],
+      "properties": {"id": {}, "x": {}, "y": {}, "z": {}}
+    }
+  }
+}

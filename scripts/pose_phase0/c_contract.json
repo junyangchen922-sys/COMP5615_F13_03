@@ -1,0 +1,23 @@
+{
+  "schema": "phase0-future-solver-contract/1.0",
+  "status": "reserved-not-implemented",
+  "publication_ready": false,
+  "inputs": {
+    "observations": "immutable 21 points per hand, provenance, confidence / validity, 2D image observations when available",
+    "edited_targets": "separate optional weighted observations; do not overwrite original measurements",
+    "rig": "canonical rest geometry, rest local axes, fixed normalized lengths, parent hierarchy, hand convention",
+    "layout": "same global frame, camera and scale as A/B experiment"
+  },
+  "forbidden_solver_inputs": [
+    "A ground-truth complete transforms",
+    "test-case label as a fixed pose lookup",
+    "per-case beautifying camera or scale"
+  ],
+  "outputs": {
+    "pose": "explicit root SE3 plus parent-local rotations and derived global skinning matrices",
+    "rig_id": "version and original hashes",
+    "diagnostics": "residual by observation, constraints, ambiguity, convergence and fallback"
+  },
+  "evaluation": "same immutable layout, same downstream projection, same original inputs; report ambiguity rather than claiming unique monocular 3D truth",
+  "runtime_default_changed": false
+}

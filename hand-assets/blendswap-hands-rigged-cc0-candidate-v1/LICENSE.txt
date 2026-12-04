@@ -1,0 +1,5 @@
+Hands Rigged / Human Hands with armature by SparrowHawk
+Source: https://blendswap.com/blend/22269
+Original bundled license: Blend #92895, Creative Commons Zero 1.0
+SPDX: CC0-1.0
+https://creativecommons.org/publicdomain/zero/1.0/legalcode

@@ -1,0 +1,2 @@
+# Preserve frozen experiment byte hashes across checkouts.
+* -text

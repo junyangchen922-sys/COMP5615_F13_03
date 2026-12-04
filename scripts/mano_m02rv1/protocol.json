@@ -1,0 +1,77 @@
+{
+  "experiment": "M02-RV1",
+  "input": "output/mano-m02r/comparison/actual-original-2048.png",
+  "input_sha256": "0b1b84fd30f28670037f953961c10c0a184fba456529ac53fdb26c71c6d65e80",
+  "candidate_limit": 2,
+  "api_calls": 0,
+  "display_size": 1024,
+  "native_size": 2048,
+  "enlargement_canvas": 4096,
+  "targets_diagnostic_only": {
+    "gap1": [
+      820,
+      872,
+      870,
+      922
+    ],
+    "gap2": [
+      1148,
+      972,
+      1198,
+      1022
+    ]
+  },
+  "other_regions_1024": {
+    "long_outline": [
+      540,
+      600,
+      585,
+      765
+    ],
+    "tip_turn": [
+      525,
+      335,
+      570,
+      390
+    ],
+    "narrow_gap": [
+      595,
+      390,
+      660,
+      480
+    ],
+    "fine_marks": [
+      580,
+      495,
+      665,
+      640
+    ],
+    "junction_micro": [
+      470,
+      435,
+      555,
+      550
+    ]
+  },
+  "thresholds": [
+    100,
+    128,
+    160,
+    200,
+    220
+  ],
+  "grading": {
+    "tier1": "Clear source-supported gap, hole or short-line lost/merged with visible structural effect: reject or repair; neither size nor count alone decides.",
+    "tier2": "Threshold-sensitive or diagonal/subpixel connectivity: retain raw gray, complementary4/8 topology and vector geometry evidence; unresolved semantics require manual review; not automatically excused.",
+    "tier3": "No confirmed structural change, small normal-size effect: document coverage/curvature difference; cannot reclassify tier1 to pass."
+  },
+  "digital_topology": "Primary paired ink8/background4; also report ink4/background8, and former8/8 only as legacy diagnostic, never compare mixed counts.",
+  "candidate_acceptance": "No unresolved confirmed tier1 change; bounded local displacement and complexity; actual nonempty Qt/browser; tier2 listed for manual review, not semantic success.",
+  "limits": {
+    "max_local_vector_move_native_px": 1.0,
+    "max_nodes_multiple_of_B": 1.5,
+    "no_global_morphology": true,
+    "no_roi_input_to_algorithm": true
+  },
+  "candidate_strategy": "pending stage evidence; not preselected"
+}

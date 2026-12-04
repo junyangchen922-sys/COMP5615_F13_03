@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Schema 3.0 body document",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "type",
+    "sign_language",
+    "symbol",
+    "coordinate_system",
+    "hands",
+    "body"
+  ],
+  "properties": {
+    "schema_version": {"const": "3.0"},
+    "type": {"const": "sign_pose"},
+    "sign_language": {"type": "string", "pattern": ".*\\S.*"},
+    "symbol": {"type": "string", "pattern": ".*\\S.*"},
+    "coordinate_system": {"$ref": "#/$defs/coordinateSystem"},
+    "hands": {"$ref": "#/$defs/hands"},
+    "body": {"$ref": "#/$defs/body"},
+    "metadata": {"type": "object"}
+  },
+  "$defs": {
+    "coordinateSystem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["space", "frame", "units", "origin", "x_axis", "y_axis", "z_axis", "axis_handedness"],
+      "properties": {
+        "space": {"const": "world"},
+        "frame": {"const": "signer_world_v1"},
+        "units": {"const": "meter"},
+        "origin": {"const": "midpoint(left_hip,right_hip)"},
+        "x_axis": {"const": "signer_right"},
+        "y_axis": {"const": "up"},
+        "z_axis": {"const": "away_from_viewer"},
+        "axis_handedness": {"const": "right-handed"}
+      }
+    },
+    "hands": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["left", "right"],
+      "properties": {
+        "left": {"$ref": "#/$defs/handReference"},
+        "right": {"$ref": "#/$defs/handReference"}
+      }
+    },
+    "handReference": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["file"],
+      "properties": {
+        "file": {"type": "string", "minLength": 1, "pattern": ".*\\.json$"}
+      }
+    },
+    "body": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["data_status", "landmarks"],
+      "properties": {
+        "data_status": {"enum": ["detected", "default"]},
+        "landmarks": {"type": "array", "items": {"$ref": "#/$defs/landmark"}}
+      }
+    },
+    "landmark": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "x", "y", "z"],
+      "properties": {"id": {}, "x": {}, "y": {}, "z": {}}
+    }
+  }
+}

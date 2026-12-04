@@ -1,0 +1,95 @@
+{
+  "camera": {
+    "direction": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "focal_point": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "parallel_scale": null,
+    "position": [
+      0.0,
+      0.0,
+      -3.0
+    ],
+    "projection": "orthographic",
+    "view_up": [
+      0.0,
+      1.0,
+      0.0
+    ]
+  },
+  "preview_sha256": "e47f28b05eb4084ab40310c1aa14afba160f86c0d15682363b406fa0e3562a0b",
+  "quality": {
+    "clipped": false,
+    "layout_profile": "bsl-hand-illustration-v1",
+    "left": {
+      "bounds": [
+        274.75,
+        170.25,
+        387.25,
+        284.75
+      ],
+      "clipped": false,
+      "closed_contour_count": 1,
+      "contour_count": 1,
+      "contour_point_count": 75,
+      "detail_count": 8,
+      "detail_outside_mask_samples": 1,
+      "joint_crease_count": 8,
+      "palm_crease_count": 0,
+      "safe_margin": 92.75,
+      "self_intersection_count": 0,
+      "silhouette_area": 7512.9375
+    },
+    "minimum_contour_distance": 0.0,
+    "overlap_area_ratio": 0.130974,
+    "right": {
+      "bounds": [
+        148.5,
+        214.75,
+        313.5,
+        342.75
+      ],
+      "clipped": false,
+      "closed_contour_count": 1,
+      "contour_count": 1,
+      "contour_point_count": 81,
+      "detail_count": 10,
+      "detail_outside_mask_samples": 0,
+      "joint_crease_count": 9,
+      "palm_crease_count": 1,
+      "safe_margin": 116.5,
+      "self_intersection_count": 0,
+      "silhouette_area": 8221.1875
+    },
+    "scale": 737.5,
+    "schema": "fingerspelling-illustration-quality/1.0",
+    "total_detail_outside_mask_samples": 1,
+    "total_self_intersections": 0,
+    "view_box": [
+      0.0,
+      0.0,
+      512.0,
+      512.0
+    ]
+  },
+  "renderer": {
+    "deformer": "lbs-v1",
+    "detail_profile": "procedural-hand-details-v1",
+    "mesh_asset": "opengameart-fps-arms-cc0-v1",
+    "style_profile": "rigged-hand-illustration-v1"
+  },
+  "sample_id": "M_05",
+  "schema": "fingerspelling-illustration-baseline/1.0",
+  "source_sha256": {
+    "body.json": "242d662686f82d6d3809b6e5a3d19c1af4998ef71e8535da6468c555b5a18678",
+    "left_hand.json": "e537bd5ec450220c78bc09c805d85997eacd8897eb241caec4d2c9f3f7fb91b5",
+    "right_hand.json": "e3a40e3546ed95505994931a7ee8c230e50b83669f3a8b926a2d1e99c5c02dfc"
+  },
+  "svg_sha256": "ea8ecda485af47f0153e950cfcb573420c2e29d8be4263d976e0159e553d9cbe"
+}

@@ -1,0 +1,84 @@
+{
+  "route": "generative-3d-guided-raster-trace-v0.1",
+  "execution_commit": "772e7879eb8e556d89ce67b468eceadd5ea9a5d4",
+  "region": "singapore",
+  "requests": 2,
+  "successful_images": 2,
+  "automatic_post_retries": 0,
+  "tests": "18 passed",
+  "publication_ready": false,
+  "paid_fallback": false,
+  "billing_verification": "user confirmed free quota and effective Free Quota Only; bill not independently queried",
+  "cases": [
+    {
+      "case": "E_05",
+      "language": "BSL",
+      "letter": "E",
+      "model_requested": "qwen-image-2.0-pro-2026-06-22",
+      "model_returned": null,
+      "request_id": "ff1becb1-8027-9769-ae6d-d85859e76ada",
+      "fingerprint": "22fb7e5ad0d4507c8550940ad5724e193b70227edfe45d76646266b215869729",
+      "generation_seconds": 29.66642470000079,
+      "download_seconds": 1.6228530000080355,
+      "trace_seconds": 0.18907089999993332,
+      "usage": {
+        "image_count": 1,
+        "width": 1024,
+        "height": 1024
+      },
+      "prepared_sha256": "00f41e1282f6e16a6b12d2bbcb3c3f2272c9629fa5e428b27a0c3dccd4ff4a2d",
+      "label_source_sha256": "79b358a4abc6b9876fdae7ef01bc9b5be7421be925dbe2a7bfc6de777219623f",
+      "packaged_asset": "bsl-e-static-both-g01b-v01.svg",
+      "vector_geometry_changed": false,
+      "png_sha256": "540eb3b2926c97625543ae413d496dbf4f25574f07b0033a070bd31d7f9e361d",
+      "svg_sha256": "caaae90317930d2947202a370ea1fdff896f086b8df5dcf709acb33d76e957a0",
+      "svg_bytes": 84670,
+      "browser_check": {
+        "status": "rendered",
+        "source_sha256": "caaae90317930d2947202a370ea1fdff896f086b8df5dcf709acb33d76e957a0",
+        "ink_iou": 1.0,
+        "mean_rgb_difference": 0.06009387969970703,
+        "browser_parent_css_inheritance": true,
+        "browser": "Microsoft Edge headless",
+        "qt": "QSvgRenderer, same engine as application; no interactive UI acceptance"
+      },
+      "png_threshold_vs_qt_iou": 1.0,
+      "local_output": "output/g01b/deliverables/E_05"
+    },
+    {
+      "case": "F_05",
+      "language": "BSL",
+      "letter": "F",
+      "model_requested": "qwen-image-2.0-pro-2026-06-22",
+      "model_returned": null,
+      "request_id": "b6c3c66f-e8a7-949c-8af3-0679b5509555",
+      "fingerprint": "866ed8533d623356519d4a1fb721195f62956e0ca6e996ca81beb7bb8dfe7f75",
+      "generation_seconds": 29.170440999994753,
+      "download_seconds": 0.9141680000029737,
+      "trace_seconds": 0.1831906000006711,
+      "usage": {
+        "image_count": 1,
+        "width": 1024,
+        "height": 1024
+      },
+      "prepared_sha256": "ad25deb6aa420aa2020c3fb902808a97bafa06a9e17603a2210f50611bff7534",
+      "label_source_sha256": "d291b0bf108bc5b0c26f4e21c6a2b101434e6ef8aaa9bfcd6c40697767412e6d",
+      "packaged_asset": "bsl-f-static-both-g01b-v01.svg",
+      "vector_geometry_changed": false,
+      "png_sha256": "e282afd37fac61259f057f3ca1c2d6edc780d47e7cd26d2791cd0bb998fe46e3",
+      "svg_sha256": "7c5f7e478a25cdeaa26500a55799a2802d675ac6c7fa610e79cfc903516d71ac",
+      "svg_bytes": 62014,
+      "browser_check": {
+        "status": "rendered",
+        "source_sha256": "7c5f7e478a25cdeaa26500a55799a2802d675ac6c7fa610e79cfc903516d71ac",
+        "ink_iou": 1.0,
+        "mean_rgb_difference": 0.08415985107421875,
+        "browser_parent_css_inheritance": true,
+        "browser": "Microsoft Edge headless",
+        "qt": "QSvgRenderer, same engine as application; no interactive UI acceptance"
+      },
+      "png_threshold_vs_qt_iou": 1.0,
+      "local_output": "output/g01b/deliverables/F_05"
+    }
+  ]
+}

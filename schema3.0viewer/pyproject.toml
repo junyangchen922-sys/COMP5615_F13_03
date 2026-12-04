@@ -1,0 +1,22 @@
+[project]
+name = "schema3-viewer"
+version = "0.1.0"
+requires-python = ">=3.10,<3.12"
+dependencies = [
+    "cv-experiment",
+    "numpy>=1.24,<2",
+    "pyvista>=0.46,<0.47",
+]
+
+[project.scripts]
+schema3-viewer = "schema3_viewer.cli:main"
+
+[tool.uv.sources]
+cv-experiment = { workspace = true }
+
+[dependency-groups]
+dev = ["pytest>=8", "pyright>=1.1", "ruff>=0.12"]
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"

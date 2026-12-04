@@ -1,0 +1,12 @@
+{
+  "python": "D:/local-runtime/python.exe",
+  "resource_root": "D:/local-assets/fingerspelling",
+  "output_root": "D:/local-results/fingerspelling-demo",
+  "demo_png": "D:/local-results/g01b/candidate.png",
+  "mano_pose": "D:/local-results/mano/frozen-input.npz",
+  "native_python": "D:/local-runtime/hamer/python.exe",
+  "hamer_root": "D:/local-assets/hamer",
+  "mano_models": "D:/local-assets/mano/models",
+  "hamer_device": "cuda",
+  "historical_ah_runs": []
+}

@@ -1,0 +1,37 @@
+# Keep source and configuration files consistent across Windows and macOS.
+* text=auto eol=lf
+
+# Native Windows launchers may use CRLF.
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Common binary assets must never receive line-ending conversion.
+*.blend binary
+*.gif binary
+*.jpg binary
+*.jpeg binary
+*.mp4 binary
+*.onnx binary
+*.png binary
+*.pt binary
+*.pth binary
+*.webm binary
+releases/windows-x64/demo.zip.part* binary
+
+# Preserve authored bytes: manifests and frozen baselines include SHA-256 digests.
+hand-assets/** -text
+fingerspelling-asset-generator/tests/fixtures/illustration_golden/** -text
+
+# Demo-preintegration experiment archives retain execution-time source hashes.
+scripts/mano_m02/** -text
+docs/demo/MANO_M02_VECTOR_GENERATIVE_2026-09-09.md -text
+scripts/mano_m02s/** -text
+docs/demo/MANO_M02S_SMOOTH_STRUCTURE_2026-09-09.md -text
+scripts/mano_m02r/** -text
+docs/demo/MANO_M02R_NATIVE_RESOLUTION_2026-09-09.md -text
+scripts/mano_m02rv/** -text
+docs/demo/MANO_M02RV_NATIVE_VECTOR_2026-09-09.md -text
+scripts/mano_m02rv1/** -text
+docs/demo/MANO_M02RV1_GRADED_GAP_2026-09-09.md -text
+scripts/mano_m03t/** -text
+docs/demo/MANO_M03T_THUMB_PROVENANCE_2026-09-09.md -text

@@ -1,0 +1,424 @@
+[
+  {
+    "id": "open",
+    "kind": "native-control-natural-candidate"
+  },
+  {
+    "id": "index-palmar-15",
+    "kind": "native-local-axis-corrected-sweep",
+    "finger": -15
+  },
+  {
+    "id": "index-palmar-30",
+    "kind": "native-local-axis-corrected-sweep",
+    "finger": -30
+  },
+  {
+    "id": "index-palmar-45",
+    "kind": "native-local-axis-corrected-sweep",
+    "finger": -45
+  },
+  {
+    "id": "opposition-33",
+    "kind": "native-control-natural-candidate",
+    "mirror_yz": true,
+    "deltas": {
+      "Bone.021": [
+        -9.9,
+        0,
+        -4.95
+      ],
+      "Bone.017": [
+        -4.95,
+        0,
+        0
+      ],
+      "Bone.018": [
+        -8.25,
+        0,
+        0
+      ],
+      "Bone.019": [
+        -4.95,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "opposition-66",
+    "kind": "native-control-natural-candidate",
+    "mirror_yz": true,
+    "deltas": {
+      "Bone.021": [
+        -19.8,
+        0,
+        -9.9
+      ],
+      "Bone.017": [
+        -9.9,
+        0,
+        0
+      ],
+      "Bone.018": [
+        -16.5,
+        0,
+        0
+      ],
+      "Bone.019": [
+        -9.9,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "opposition-100",
+    "kind": "native-control-natural-candidate",
+    "mirror_yz": true,
+    "deltas": {
+      "Bone.021": [
+        -30,
+        0,
+        -15
+      ],
+      "Bone.017": [
+        -15,
+        0,
+        0
+      ],
+      "Bone.018": [
+        -25,
+        0,
+        0
+      ],
+      "Bone.019": [
+        -15,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "fist-palmar-50",
+    "kind": "native-control-natural-candidate",
+    "mirror_yz": true,
+    "deltas": {
+      "index control": [
+        -20.0,
+        0,
+        0
+      ],
+      "Bone": [
+        -4.5,
+        0,
+        0
+      ],
+      "Bone.001": [
+        -14.5,
+        0,
+        0
+      ],
+      "Bone.002": [
+        5.5,
+        0,
+        0
+      ],
+      "Major control": [
+        -20.0,
+        0,
+        0
+      ],
+      "Bone.003": [
+        -4.5,
+        0,
+        0
+      ],
+      "Bone.004": [
+        -14.5,
+        0,
+        0
+      ],
+      "Bone.005": [
+        5.5,
+        0,
+        0
+      ],
+      "Ring control": [
+        -20.0,
+        0,
+        0
+      ],
+      "Bone.006": [
+        -4.5,
+        0,
+        0
+      ],
+      "Bone.007": [
+        -14.5,
+        0,
+        0
+      ],
+      "Bone.008": [
+        5.5,
+        0,
+        0
+      ],
+      "Pinky control": [
+        -20.0,
+        0,
+        0
+      ],
+      "Bone.009": [
+        -4.5,
+        0,
+        0
+      ],
+      "Bone.010": [
+        -14.5,
+        0,
+        0
+      ],
+      "Bone.011": [
+        5.5,
+        0,
+        0
+      ],
+      "Bone.021": [
+        -15.0,
+        0,
+        -7.5
+      ],
+      "Bone.017": [
+        -7.5,
+        0,
+        0
+      ],
+      "Bone.018": [
+        -12.5,
+        0,
+        0
+      ],
+      "Bone.019": [
+        -7.5,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "fist-palmar-100",
+    "kind": "native-control-natural-candidate",
+    "mirror_yz": true,
+    "deltas": {
+      "index control": [
+        -40.0,
+        0,
+        0
+      ],
+      "Bone": [
+        -9.0,
+        0,
+        0
+      ],
+      "Bone.001": [
+        -29.0,
+        0,
+        0
+      ],
+      "Bone.002": [
+        11.0,
+        0,
+        0
+      ],
+      "Major control": [
+        -40.0,
+        0,
+        0
+      ],
+      "Bone.003": [
+        -9.0,
+        0,
+        0
+      ],
+      "Bone.004": [
+        -29.0,
+        0,
+        0
+      ],
+      "Bone.005": [
+        11.0,
+        0,
+        0
+      ],
+      "Ring control": [
+        -40.0,
+        0,
+        0
+      ],
+      "Bone.006": [
+        -9.0,
+        0,
+        0
+      ],
+      "Bone.007": [
+        -29.0,
+        0,
+        0
+      ],
+      "Bone.008": [
+        11.0,
+        0,
+        0
+      ],
+      "Pinky control": [
+        -40.0,
+        0,
+        0
+      ],
+      "Bone.009": [
+        -9.0,
+        0,
+        0
+      ],
+      "Bone.010": [
+        -29.0,
+        0,
+        0
+      ],
+      "Bone.011": [
+        11.0,
+        0,
+        0
+      ],
+      "Bone.021": [
+        -30.0,
+        0,
+        -15.0
+      ],
+      "Bone.017": [
+        -15.0,
+        0,
+        0
+      ],
+      "Bone.018": [
+        -25.0,
+        0,
+        0
+      ],
+      "Bone.019": [
+        -15.0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "fist-palmar-volume",
+    "kind": "same-pose-native-dual-quaternion-control",
+    "mirror_yz": true,
+    "deltas": {
+      "index control": [
+        -40.0,
+        0,
+        0
+      ],
+      "Bone": [
+        -9.0,
+        0,
+        0
+      ],
+      "Bone.001": [
+        -29.0,
+        0,
+        0
+      ],
+      "Bone.002": [
+        11.0,
+        0,
+        0
+      ],
+      "Major control": [
+        -40.0,
+        0,
+        0
+      ],
+      "Bone.003": [
+        -9.0,
+        0,
+        0
+      ],
+      "Bone.004": [
+        -29.0,
+        0,
+        0
+      ],
+      "Bone.005": [
+        11.0,
+        0,
+        0
+      ],
+      "Ring control": [
+        -40.0,
+        0,
+        0
+      ],
+      "Bone.006": [
+        -9.0,
+        0,
+        0
+      ],
+      "Bone.007": [
+        -29.0,
+        0,
+        0
+      ],
+      "Bone.008": [
+        11.0,
+        0,
+        0
+      ],
+      "Pinky control": [
+        -40.0,
+        0,
+        0
+      ],
+      "Bone.009": [
+        -9.0,
+        0,
+        0
+      ],
+      "Bone.010": [
+        -29.0,
+        0,
+        0
+      ],
+      "Bone.011": [
+        11.0,
+        0,
+        0
+      ],
+      "Bone.021": [
+        -30.0,
+        0,
+        -15.0
+      ],
+      "Bone.017": [
+        -15.0,
+        0,
+        0
+      ],
+      "Bone.018": [
+        -25.0,
+        0,
+        0
+      ],
+      "Bone.019": [
+        -15.0,
+        0,
+        0
+      ]
+    },
+    "preserve_volume": true
+  }
+]

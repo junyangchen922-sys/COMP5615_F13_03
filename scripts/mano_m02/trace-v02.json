@@ -1,0 +1,10 @@
+{
+  "version": "m02-local-isophote-cubic-v02",
+  "threshold": 200,
+  "min_component_pixels": 3,
+  "isoline_sampling": 4,
+  "boundary_error_pixels": 0.8,
+  "smoothing_rms_pixels": 0.5,
+  "viewbox": 512,
+  "gap_policy": "No morphology; preserve components/holes and bound sampled geometry error; reject/fallback explicitly"
+}

@@ -1,0 +1,106 @@
+{
+  "experiment": "M03-T",
+  "publication_ready": false,
+  "api_calls": 0,
+  "baseline": "output/line-readability/input.npz",
+  "target": {
+    "side": "left",
+    "image": "right open hand",
+    "bones": [
+      "thumb.01.L",
+      "thumb.02.L",
+      "thumb.03.L"
+    ]
+  },
+  "camera": {
+    "projection": "orthographic",
+    "scale_svg_per_m": 737.5,
+    "canvas": 512,
+    "render": 1024,
+    "anchor": [
+      256,
+      160
+    ],
+    "yaw_degrees": [
+      -10,
+      10
+    ],
+    "axis": "world +Y; rotate camera direction/up/right only, recompute focus to preserve shoulder anchor"
+  },
+  "thumb": {
+    "degrees": [
+      -8,
+      8
+    ],
+    "axis": "frozen left palm normal = unit(cross(index MCP-wrist,pinky MCP-wrist)); diagnostic world axis, not assumed native flexion axis",
+    "pivot": "posed thumb.01.L rest_head",
+    "rule": "premultiply same rigid pivot rotation onto three thumb skinning matrices only; rest assets and all other matrices unchanged",
+    "acceptance": "diagnostic only; reject for gesture/contact break or new cross-digit/cross-hand intersection; no winner merely from larger thumb"
+  },
+  "diagnostic_rois_1024": {
+    "photo": [
+      390,
+      420,
+      635,
+      730
+    ],
+    "model": [
+      520,
+      443,
+      603,
+      568
+    ],
+    "generated": [
+      520,
+      443,
+      603,
+      568
+    ]
+  },
+  "manual_outline_points_1024": {
+    "shaded": {
+      "tip": [
+        550,
+        470
+      ],
+      "web": [
+        572,
+        520
+      ],
+      "base": [
+        549,
+        559
+      ]
+    },
+    "structure": {
+      "tip": [
+        547,
+        469
+      ],
+      "web": [
+        574,
+        496
+      ],
+      "base": [
+        555,
+        548
+      ]
+    },
+    "PNG": {
+      "tip": [
+        550,
+        469
+      ],
+      "web": [
+        574,
+        494
+      ],
+      "base": [
+        553,
+        548
+      ]
+    },
+    "note": "screen-picked approximate visible anchors +/-5px, not anatomical joint coordinates, distinct normalized canvases not registered"
+  },
+  "stop": "No M03-G/V execution, no vector fitting modifications"
+}

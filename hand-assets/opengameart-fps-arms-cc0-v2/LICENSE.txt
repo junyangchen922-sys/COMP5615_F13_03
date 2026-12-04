@@ -1,0 +1,5 @@
+FPS Arms (Rigged Only) by para
+Source: https://lpc.opengameart.org/content/fps-arms-rigged-only
+License: CC0 1.0 Universal (CC0-1.0)
+License text: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+The source page credits the MakeHuman team for the original mesh and texture.

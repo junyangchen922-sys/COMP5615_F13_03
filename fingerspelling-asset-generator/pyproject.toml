@@ -1,0 +1,36 @@
+[project]
+name = "fingerspelling-asset-generator"
+version = "2.0.0"
+description = "Windows desktop shell for the Fingerspelling Asset Generator Demo"
+readme = "README.md"
+requires-python = ">=3.10,<3.12"
+dependencies = [
+    "cv-experiment",
+    "pyside6>=6.8,<7",
+    "pyvistaqt>=0.11,<0.12",
+    "schema3-viewer",
+]
+
+[project.scripts]
+fingerspelling-asset-generator = "fingerspelling_asset_generator.application:main"
+
+[tool.uv.sources]
+cv-experiment = { workspace = true }
+schema3-viewer = { workspace = true }
+
+[tool.pytest.ini_options]
+addopts = "-ra"
+testpaths = ["tests"]
+pythonpath = [".."]
+markers = ["real_models: explicit local MediaPipe release validation"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"

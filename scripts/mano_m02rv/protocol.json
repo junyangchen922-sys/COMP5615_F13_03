@@ -1,0 +1,60 @@
+{
+  "version": "M02-RV-v01",
+  "input": "output/mano-m02r/comparison/actual-original-2048.png",
+  "input_sha256": "0b1b84fd30f28670037f953961c10c0a184fba456529ac53fdb26c71c6d65e80",
+  "input_size": [
+    2048,
+    2048
+  ],
+  "mode": "RGB",
+  "alpha_extrema": [
+    255,
+    255
+  ],
+  "rgb_channel_difference_max": 8,
+  "corner_rgba": [
+    255,
+    255,
+    255,
+    255
+  ],
+  "icc_profile_present": false,
+  "baseline": "output/mano-m02r/comparison/vector-2048/final.svg",
+  "baseline_sha256": "8276ccae0f522115e5773a6108d7ea926560967a67a79831e25e504492abb195",
+  "config": "scripts/mano_m02/trace-v04.json",
+  "regions": {
+    "long_outline": [
+      540,
+      600,
+      585,
+      765
+    ],
+    "tip_turn": [
+      525,
+      335,
+      570,
+      390
+    ],
+    "narrow_gap": [
+      595,
+      390,
+      660,
+      480
+    ],
+    "fine_marks": [
+      580,
+      495,
+      665,
+      640
+    ],
+    "junction_micro": [
+      470,
+      435,
+      555,
+      550
+    ]
+  },
+  "C_status": "Not chosen; inspect A/B first",
+  "api_calls_authorized": 0,
+  "publication_ready": false
+}

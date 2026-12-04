@@ -1,0 +1,137 @@
+{
+  "experiment": "M02-S-v01",
+  "created_utc": "2026-09-09T05:44:41.070540+00:00",
+  "HEAD": "72269fdb2b67ea93629795e6238711728b4eee97",
+  "API_calls_allowed": 0,
+  "normalization": "1024 source pixels, viewBox 512; all tolerances measured at 1024; fixed original composition",
+  "candidate_budget": 2,
+  "candidates": {
+    "S1": {
+      "max_move_px": 0.3,
+      "clearance_fraction": 0.12
+    },
+    "S2": {
+      "max_move_px": 0.55,
+      "clearance_fraction": 0.12
+    }
+  },
+  "strategy": "Re-fit frozen M02 actual vector boundaries with adaptive cubic segments and clearance-bounded movement. No region-specific algorithm or deletion. Small regions retained and flagged.",
+  "acceptance": [
+    "No component/hole identity loss or merge",
+    "No sampled self-crossing",
+    "Boundary movement bounded per local clearance",
+    "Inspect all fixed crops; topology counts alone insufficient"
+  ],
+  "regions": {
+    "E_05": {
+      "long_outline": [
+        540,
+        600,
+        585,
+        765
+      ],
+      "tip_turn": [
+        525,
+        335,
+        570,
+        390
+      ],
+      "narrow_gap": [
+        595,
+        390,
+        660,
+        480
+      ],
+      "fine_marks": [
+        580,
+        495,
+        665,
+        640
+      ],
+      "junction_micro": [
+        470,
+        435,
+        555,
+        550
+      ]
+    },
+    "F_05": {
+      "long_outline": [
+        205,
+        500,
+        470,
+        552
+      ],
+      "tip_turn": [
+        590,
+        595,
+        625,
+        650
+      ],
+      "narrow_gap": [
+        525,
+        535,
+        590,
+        605
+      ],
+      "fine_marks": [
+        465,
+        523,
+        575,
+        579
+      ],
+      "junction_micro": [
+        435,
+        580,
+        475,
+        635
+      ]
+    }
+  },
+  "inputs": {
+    "E_05": {
+      "png": {
+        "path": "output/g01b/deliverables/E_05/candidate.png",
+        "sha256": "540eb3b2926c97625543ae413d496dbf4f25574f07b0033a070bd31d7f9e361d"
+      },
+      "old_svg": {
+        "path": "output/g01b/deliverables/E_05/final.svg",
+        "sha256": "caaae90317930d2947202a370ea1fdff896f086b8df5dcf709acb33d76e957a0"
+      },
+      "m02_svg": {
+        "path": "output/mano-m02/offline-trace-v04/E_05/final.svg",
+        "sha256": "e94d3cad3232584f44e42e99f4f4d35a9a9cdd769d8a1de912f61d6135f3669b"
+      },
+      "m02_manifest": {
+        "path": "output/mano-m02/offline-trace-v04/E_05/manifest.json",
+        "sha256": "f3a1c5191ec47655d5880c3fa9f8db2701c083a0658f41e0a14cfc6153078013"
+      },
+      "g01b_manifest": {
+        "path": "output/g01b/deliverables/E_05/manifest.json",
+        "sha256": "a31531f02ca1fe009dbf8a2ceb6837c1918e3a36f1d1c107b244d86c9996b962"
+      }
+    },
+    "F_05": {
+      "png": {
+        "path": "output/g01b/deliverables/F_05/candidate.png",
+        "sha256": "e282afd37fac61259f057f3ca1c2d6edc780d47e7cd26d2791cd0bb998fe46e3"
+      },
+      "old_svg": {
+        "path": "output/g01b/deliverables/F_05/final.svg",
+        "sha256": "7c5f7e478a25cdeaa26500a55799a2802d675ac6c7fa610e79cfc903516d71ac"
+      },
+      "m02_svg": {
+        "path": "output/mano-m02/offline-trace-v04/F_05/final.svg",
+        "sha256": "4a3ab8aae531f237bf15634c03ec8b042c62ff0c717e603835f835e6d47f9f52"
+      },
+      "m02_manifest": {
+        "path": "output/mano-m02/offline-trace-v04/F_05/manifest.json",
+        "sha256": "29b225314c142560e41fda0fa715bac523ffbde5af1fdab01f01e7f4e7b7a538"
+      },
+      "g01b_manifest": {
+        "path": "output/g01b/deliverables/F_05/manifest.json",
+        "sha256": "62e05dd1d4da512a8433a5299c24c8255cb868b048f371f0a55308969f4df995"
+      }
+    }
+  }
+}

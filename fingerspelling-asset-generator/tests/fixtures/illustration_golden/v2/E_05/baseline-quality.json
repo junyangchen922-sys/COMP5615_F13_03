@@ -1,0 +1,95 @@
+{
+  "camera": {
+    "direction": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "focal_point": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "parallel_scale": null,
+    "position": [
+      0.0,
+      0.0,
+      -3.0
+    ],
+    "projection": "orthographic",
+    "view_up": [
+      0.0,
+      1.0,
+      0.0
+    ]
+  },
+  "preview_sha256": "1a1a6b1a0e6fe76bf174de5e84fe480541cb670d4e76dc9e83f44a9ff62fcb5f",
+  "quality": {
+    "clipped": false,
+    "layout_profile": "bsl-hand-illustration-v1",
+    "left": {
+      "bounds": [
+        272.0,
+        177.75,
+        386.0,
+        322.25
+      ],
+      "clipped": false,
+      "closed_contour_count": 1,
+      "contour_count": 1,
+      "contour_point_count": 99,
+      "detail_count": 8,
+      "detail_outside_mask_samples": 0,
+      "joint_crease_count": 8,
+      "palm_crease_count": 0,
+      "safe_margin": 94.0,
+      "self_intersection_count": 0,
+      "silhouette_area": 8868.6875
+    },
+    "minimum_contour_distance": 3.015661,
+    "overlap_area_ratio": 0.0,
+    "right": {
+      "bounds": [
+        132.0,
+        176.25,
+        277.5,
+        294.0
+      ],
+      "clipped": false,
+      "closed_contour_count": 1,
+      "contour_count": 1,
+      "contour_point_count": 69,
+      "detail_count": 9,
+      "detail_outside_mask_samples": 0,
+      "joint_crease_count": 8,
+      "palm_crease_count": 1,
+      "safe_margin": 100.0,
+      "self_intersection_count": 0,
+      "silhouette_area": 6774.5
+    },
+    "scale": 737.5,
+    "schema": "fingerspelling-illustration-quality/1.0",
+    "total_detail_outside_mask_samples": 0,
+    "total_self_intersections": 0,
+    "view_box": [
+      0.0,
+      0.0,
+      512.0,
+      512.0
+    ]
+  },
+  "renderer": {
+    "deformer": "lbs-v1",
+    "detail_profile": "procedural-hand-details-v1",
+    "mesh_asset": "opengameart-fps-arms-cc0-v1",
+    "style_profile": "rigged-hand-illustration-v1"
+  },
+  "sample_id": "E_05",
+  "schema": "fingerspelling-illustration-baseline/1.0",
+  "source_sha256": {
+    "body.json": "79b358a4abc6b9876fdae7ef01bc9b5be7421be925dbe2a7bfc6de777219623f",
+    "left_hand.json": "02e0f603856ad94e69b2a5844ef6ced0f425214834724d0583f9eb37c7c8315a",
+    "right_hand.json": "9f0fa82b916e347fd1e81193194229ead5115aa82e6f2030e5ebe6176ef51f76"
+  },
+  "svg_sha256": "5dc0791a1d3e5fbf368c76262b6b44e60a903c5bedd41f3496f6e21c32a835fb"
+}

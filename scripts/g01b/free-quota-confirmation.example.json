@@ -1,0 +1,10 @@
+{
+  "account_site": "international-or-china-confirm-in-your-console",
+  "region": "singapore",
+  "model": "qwen-image-2.0-pro-2026-06-22",
+  "checked_at_utc": "REPLACE_WITH_ACTUAL_CHECK_TIME_ISO8601",
+  "remaining_images": 0,
+  "server_free_quota_only_effective": false,
+  "user_confirmed": false,
+  "note": "Example only. Copy to ignored output/g01b/free-quota-confirmation.json after inspecting your account. This file cannot enable the server-side guard."
+}

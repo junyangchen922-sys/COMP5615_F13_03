@@ -1,0 +1,6 @@
+# Observed working environment; isolated experiment dependencies.
+requests==2.34.2
+Pillow==12.3.0
+numpy==1.26.4
+opencv-python==4.11.0.86
+PySide6==6.11.2

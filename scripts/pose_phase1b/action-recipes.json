@@ -1,0 +1,898 @@
+[
+  {
+    "id": "open",
+    "kind": "native-author-neutral-unit-thumb",
+    "remove_thumb_pose_scale": true
+  },
+  {
+    "id": "bind-rest",
+    "kind": "native-bind-reference",
+    "bind_rest": true,
+    "remove_thumb_pose_scale": true
+  },
+  {
+    "id": "terminal-roll30",
+    "kind": "unobservable-roll-counterexample",
+    "bind_rest": true,
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.002": [
+        0,
+        30,
+        0
+      ]
+    }
+  },
+  {
+    "id": "index-coordinated-12",
+    "kind": "native-independent-basic-action",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone": [
+        -9.600000000000001,
+        0,
+        0
+      ],
+      "Bone.001": [
+        -12.0,
+        0,
+        0
+      ],
+      "Bone.002": [
+        -7.800000000000001,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "index-coordinated-25",
+    "kind": "native-independent-basic-action",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone": [
+        -20.0,
+        0,
+        0
+      ],
+      "Bone.001": [
+        -25.0,
+        0,
+        0
+      ],
+      "Bone.002": [
+        -16.25,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "index-coordinated-40",
+    "kind": "native-independent-basic-action",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone": [
+        -32.0,
+        0,
+        0
+      ],
+      "Bone.001": [
+        -40.0,
+        0,
+        0
+      ],
+      "Bone.002": [
+        -26.0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "middle-coordinated-12",
+    "kind": "native-independent-basic-action",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.003": [
+        -9.600000000000001,
+        0,
+        0
+      ],
+      "Bone.004": [
+        -12.0,
+        0,
+        0
+      ],
+      "Bone.005": [
+        -7.800000000000001,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "middle-coordinated-25",
+    "kind": "native-independent-basic-action",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.003": [
+        -20.0,
+        0,
+        0
+      ],
+      "Bone.004": [
+        -25.0,
+        0,
+        0
+      ],
+      "Bone.005": [
+        -16.25,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "middle-coordinated-40",
+    "kind": "native-independent-basic-action",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.003": [
+        -32.0,
+        0,
+        0
+      ],
+      "Bone.004": [
+        -40.0,
+        0,
+        0
+      ],
+      "Bone.005": [
+        -26.0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "ring-coordinated-12",
+    "kind": "native-independent-basic-action",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.006": [
+        -9.600000000000001,
+        0,
+        0
+      ],
+      "Bone.007": [
+        -12.0,
+        0,
+        0
+      ],
+      "Bone.008": [
+        -7.800000000000001,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "ring-coordinated-25",
+    "kind": "native-independent-basic-action",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.006": [
+        -20.0,
+        0,
+        0
+      ],
+      "Bone.007": [
+        -25.0,
+        0,
+        0
+      ],
+      "Bone.008": [
+        -16.25,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "ring-coordinated-40",
+    "kind": "native-independent-basic-action",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.006": [
+        -32.0,
+        0,
+        0
+      ],
+      "Bone.007": [
+        -40.0,
+        0,
+        0
+      ],
+      "Bone.008": [
+        -26.0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "pinky-coordinated-12",
+    "kind": "native-independent-basic-action",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.009": [
+        -9.600000000000001,
+        0,
+        0
+      ],
+      "Bone.010": [
+        -12.0,
+        0,
+        0
+      ],
+      "Bone.011": [
+        -7.800000000000001,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "pinky-coordinated-25",
+    "kind": "native-independent-basic-action",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.009": [
+        -20.0,
+        0,
+        0
+      ],
+      "Bone.010": [
+        -25.0,
+        0,
+        0
+      ],
+      "Bone.011": [
+        -16.25,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "pinky-coordinated-40",
+    "kind": "native-independent-basic-action",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.009": [
+        -32.0,
+        0,
+        0
+      ],
+      "Bone.010": [
+        -40.0,
+        0,
+        0
+      ],
+      "Bone.011": [
+        -26.0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "thumb-open-10",
+    "kind": "native-independent-thumb-opening",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.021": [
+        10,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "thumb-opposition-10",
+    "kind": "native-independent-staged-opposition",
+    "remove_thumb_pose_scale": true,
+    "mirror_yz": true,
+    "deltas": {
+      "Bone.021": [
+        -10,
+        0,
+        -5.0
+      ],
+      "Bone.017": [
+        -5.0,
+        0,
+        0
+      ],
+      "Bone.018": [
+        -6.0,
+        0,
+        0
+      ],
+      "Bone.019": [
+        -4.0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "thumb-open-20",
+    "kind": "native-independent-thumb-opening",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.021": [
+        20,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "thumb-opposition-20",
+    "kind": "native-independent-staged-opposition",
+    "remove_thumb_pose_scale": true,
+    "mirror_yz": true,
+    "deltas": {
+      "Bone.021": [
+        -20,
+        0,
+        -10.0
+      ],
+      "Bone.017": [
+        -10.0,
+        0,
+        0
+      ],
+      "Bone.018": [
+        -12.0,
+        0,
+        0
+      ],
+      "Bone.019": [
+        -8.0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "thumb-open-30",
+    "kind": "native-independent-thumb-opening",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.021": [
+        30,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "thumb-opposition-30",
+    "kind": "native-independent-staged-opposition",
+    "remove_thumb_pose_scale": true,
+    "mirror_yz": true,
+    "deltas": {
+      "Bone.021": [
+        -30,
+        0,
+        -15.0
+      ],
+      "Bone.017": [
+        -15.0,
+        0,
+        0
+      ],
+      "Bone.018": [
+        -18.0,
+        0,
+        0
+      ],
+      "Bone.019": [
+        -12.0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "multi-fist-candidate-15",
+    "kind": "native-combination-candidate-NOT-natural-ground-truth",
+    "remove_thumb_pose_scale": true,
+    "mirror_yz": true,
+    "deltas": {
+      "Bone": [
+        -12.0,
+        0,
+        0
+      ],
+      "Bone.001": [
+        -15.0,
+        0,
+        0
+      ],
+      "Bone.002": [
+        -9.75,
+        0,
+        0
+      ],
+      "Bone.003": [
+        -12.0,
+        0,
+        0
+      ],
+      "Bone.004": [
+        -15.0,
+        0,
+        0
+      ],
+      "Bone.005": [
+        -9.75,
+        0,
+        0
+      ],
+      "Bone.006": [
+        -12.0,
+        0,
+        0
+      ],
+      "Bone.007": [
+        -15.0,
+        0,
+        0
+      ],
+      "Bone.008": [
+        -9.75,
+        0,
+        0
+      ],
+      "Bone.009": [
+        -12.0,
+        0,
+        0
+      ],
+      "Bone.010": [
+        -15.0,
+        0,
+        0
+      ],
+      "Bone.011": [
+        -9.75,
+        0,
+        0
+      ],
+      "Bone.021": [
+        -15,
+        0,
+        -10
+      ],
+      "Bone.017": [
+        -10,
+        0,
+        0
+      ],
+      "Bone.018": [
+        -15,
+        0,
+        0
+      ],
+      "Bone.019": [
+        -10,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "multi-fist-candidate-30",
+    "kind": "native-combination-candidate-NOT-natural-ground-truth",
+    "remove_thumb_pose_scale": true,
+    "mirror_yz": true,
+    "deltas": {
+      "Bone": [
+        -24.0,
+        0,
+        0
+      ],
+      "Bone.001": [
+        -30.0,
+        0,
+        0
+      ],
+      "Bone.002": [
+        -19.5,
+        0,
+        0
+      ],
+      "Bone.003": [
+        -24.0,
+        0,
+        0
+      ],
+      "Bone.004": [
+        -30.0,
+        0,
+        0
+      ],
+      "Bone.005": [
+        -19.5,
+        0,
+        0
+      ],
+      "Bone.006": [
+        -24.0,
+        0,
+        0
+      ],
+      "Bone.007": [
+        -30.0,
+        0,
+        0
+      ],
+      "Bone.008": [
+        -19.5,
+        0,
+        0
+      ],
+      "Bone.009": [
+        -24.0,
+        0,
+        0
+      ],
+      "Bone.010": [
+        -30.0,
+        0,
+        0
+      ],
+      "Bone.011": [
+        -19.5,
+        0,
+        0
+      ],
+      "Bone.021": [
+        -25,
+        0,
+        -10
+      ],
+      "Bone.017": [
+        -10,
+        0,
+        0
+      ],
+      "Bone.018": [
+        -15,
+        0,
+        0
+      ],
+      "Bone.019": [
+        -10,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "multi-fist-candidate-50",
+    "kind": "native-combination-candidate-NOT-natural-ground-truth",
+    "remove_thumb_pose_scale": true,
+    "mirror_yz": true,
+    "deltas": {
+      "Bone": [
+        -40.0,
+        0,
+        0
+      ],
+      "Bone.001": [
+        -50.0,
+        0,
+        0
+      ],
+      "Bone.002": [
+        -32.5,
+        0,
+        0
+      ],
+      "Bone.003": [
+        -40.0,
+        0,
+        0
+      ],
+      "Bone.004": [
+        -50.0,
+        0,
+        0
+      ],
+      "Bone.005": [
+        -32.5,
+        0,
+        0
+      ],
+      "Bone.006": [
+        -40.0,
+        0,
+        0
+      ],
+      "Bone.007": [
+        -50.0,
+        0,
+        0
+      ],
+      "Bone.008": [
+        -32.5,
+        0,
+        0
+      ],
+      "Bone.009": [
+        -40.0,
+        0,
+        0
+      ],
+      "Bone.010": [
+        -50.0,
+        0,
+        0
+      ],
+      "Bone.011": [
+        -32.5,
+        0,
+        0
+      ],
+      "Bone.021": [
+        -25,
+        0,
+        -10
+      ],
+      "Bone.017": [
+        -10,
+        0,
+        0
+      ],
+      "Bone.018": [
+        -15,
+        0,
+        0
+      ],
+      "Bone.019": [
+        -10,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "heldout-asymmetric",
+    "kind": "heldout-native-raw-angle-recipe-not-used-to-tune-C",
+    "remove_thumb_pose_scale": true,
+    "mirror_yz": true,
+    "deltas": {
+      "Bone": [
+        -13,
+        0,
+        0
+      ],
+      "Bone.001": [
+        -29,
+        0,
+        0
+      ],
+      "Bone.002": [
+        -9,
+        0,
+        0
+      ],
+      "Bone.003": [
+        -27,
+        0,
+        0
+      ],
+      "Bone.004": [
+        -14,
+        0,
+        0
+      ],
+      "Bone.005": [
+        -18,
+        0,
+        0
+      ],
+      "Bone.006": [
+        -9,
+        0,
+        0
+      ],
+      "Bone.007": [
+        -33,
+        0,
+        0
+      ],
+      "Bone.008": [
+        -22,
+        0,
+        0
+      ],
+      "Bone.009": [
+        -31,
+        0,
+        0
+      ],
+      "Bone.010": [
+        -21,
+        0,
+        0
+      ],
+      "Bone.011": [
+        -11,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "heldout-adjacent",
+    "kind": "heldout-native-raw-angle-recipe-not-used-to-tune-C",
+    "remove_thumb_pose_scale": true,
+    "mirror_yz": true,
+    "deltas": {
+      "Bone": [
+        -21,
+        0,
+        0
+      ],
+      "Bone.001": [
+        -36,
+        0,
+        0
+      ],
+      "Bone.002": [
+        -17,
+        0,
+        0
+      ],
+      "Bone.003": [
+        -25,
+        0,
+        0
+      ],
+      "Bone.004": [
+        -39,
+        0,
+        0
+      ],
+      "Bone.005": [
+        -19,
+        0,
+        0
+      ],
+      "Bone.006": [
+        0,
+        0,
+        0
+      ],
+      "Bone.007": [
+        0,
+        0,
+        0
+      ],
+      "Bone.008": [
+        0,
+        0,
+        0
+      ],
+      "Bone.009": [
+        0,
+        0,
+        0
+      ],
+      "Bone.010": [
+        0,
+        0,
+        0
+      ],
+      "Bone.011": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "heldout-thumb",
+    "kind": "heldout-native-raw-angle-recipe-not-used-to-tune-C",
+    "remove_thumb_pose_scale": true,
+    "mirror_yz": true,
+    "deltas": {
+      "Bone": [
+        -9,
+        0,
+        0
+      ],
+      "Bone.001": [
+        -16,
+        0,
+        0
+      ],
+      "Bone.002": [
+        -7,
+        0,
+        0
+      ],
+      "Bone.003": [
+        0,
+        0,
+        0
+      ],
+      "Bone.004": [
+        0,
+        0,
+        0
+      ],
+      "Bone.005": [
+        0,
+        0,
+        0
+      ],
+      "Bone.006": [
+        0,
+        0,
+        0
+      ],
+      "Bone.007": [
+        0,
+        0,
+        0
+      ],
+      "Bone.008": [
+        0,
+        0,
+        0
+      ],
+      "Bone.009": [
+        0,
+        0,
+        0
+      ],
+      "Bone.010": [
+        0,
+        0,
+        0
+      ],
+      "Bone.011": [
+        0,
+        0,
+        0
+      ],
+      "Bone.021": [
+        -17,
+        0,
+        -7
+      ],
+      "Bone.017": [
+        -11,
+        0,
+        4
+      ],
+      "Bone.018": [
+        -23,
+        0,
+        0
+      ],
+      "Bone.019": [
+        -9,
+        0,
+        0
+      ]
+    }
+  }
+]

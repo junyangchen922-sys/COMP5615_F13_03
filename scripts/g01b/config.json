@@ -1,0 +1,28 @@
+{
+  "route": "generative-3d-guided-raster-trace-v0.1",
+  "region": "singapore",
+  "model": "qwen-image-2.0-pro-2026-04-22",
+  "parameters": {
+    "n": 1,
+    "size": "1024*1024",
+    "seed": 7391,
+    "prompt_extend": false,
+    "watermark": false,
+    "negative_prompt": "extra or missing fingers, fused digits, changed gesture, mirrored hands, arrows, motion ghosts, labels, letters, numbers, shading, color, photorealism, sketch noise"
+  },
+  "connect_timeout_s": 10,
+  "read_timeout_s": 180,
+  "download_attempts": 2,
+  "download_max_bytes": 20971520,
+  "max_total_images": 2,
+  "free_quota_only": true,
+  "trace": {
+    "threshold": 200,
+    "min_component_pixels": 3,
+    "epsilon_px": 0.3,
+    "viewbox": 512
+  },
+  "docs_checked": "2026-09-09",
+  "international_price_usd_per_output": 0.075,
+  "free_quota_note": "Account-specific remaining quota and effective server-side Free Quota Only must be confirmed; no paid fallback."
+}

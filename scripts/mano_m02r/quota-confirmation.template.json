@@ -1,0 +1,15 @@
+{
+  "region": "singapore",
+  "model": "qwen-image-2.0-pro-2026-06-22",
+  "checked_at_utc": "",
+  "remaining_images": 0,
+  "quota_expires_at": null,
+  "deployment_scope": "",
+  "entitlement_source": "",
+  "covers_requested_size": "2048*2048",
+  "server_free_quota_only_effective": false,
+  "user_confirmed": false,
+  "evidence": "TEMPLATE ONLY: replace only using current console facts; not valid account evidence",
+  "user_current_quota_valid_now": false,
+  "guard_evidence_checked_at": ""
+}

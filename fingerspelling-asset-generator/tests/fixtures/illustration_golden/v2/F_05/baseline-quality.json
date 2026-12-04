@@ -1,0 +1,95 @@
+{
+  "camera": {
+    "direction": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "focal_point": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "parallel_scale": null,
+    "position": [
+      0.0,
+      0.0,
+      -3.0
+    ],
+    "projection": "orthographic",
+    "view_up": [
+      0.0,
+      1.0,
+      0.0
+    ]
+  },
+  "preview_sha256": "3fab814ea1d02385af6cffd4e4a6e04ddc4814ace46e5b16310c55f9c9282f23",
+  "quality": {
+    "clipped": false,
+    "layout_profile": "bsl-hand-illustration-v1",
+    "left": {
+      "bounds": [
+        232.25,
+        255.25,
+        408.0,
+        320.75
+      ],
+      "clipped": false,
+      "closed_contour_count": 1,
+      "contour_count": 1,
+      "contour_point_count": 79,
+      "detail_count": 8,
+      "detail_outside_mask_samples": 0,
+      "joint_crease_count": 8,
+      "palm_crease_count": 0,
+      "safe_margin": 72.0,
+      "self_intersection_count": 0,
+      "silhouette_area": 5835.8125
+    },
+    "minimum_contour_distance": 0.0,
+    "overlap_area_ratio": 0.089697,
+    "right": {
+      "bounds": [
+        105.5,
+        250.75,
+        284.5,
+        313.5
+      ],
+      "clipped": false,
+      "closed_contour_count": 1,
+      "contour_count": 1,
+      "contour_point_count": 66,
+      "detail_count": 11,
+      "detail_outside_mask_samples": 0,
+      "joint_crease_count": 10,
+      "palm_crease_count": 1,
+      "safe_margin": 73.5,
+      "self_intersection_count": 0,
+      "silhouette_area": 5274.0
+    },
+    "scale": 737.5,
+    "schema": "fingerspelling-illustration-quality/1.0",
+    "total_detail_outside_mask_samples": 0,
+    "total_self_intersections": 0,
+    "view_box": [
+      0.0,
+      0.0,
+      512.0,
+      512.0
+    ]
+  },
+  "renderer": {
+    "deformer": "lbs-v1",
+    "detail_profile": "procedural-hand-details-v1",
+    "mesh_asset": "opengameart-fps-arms-cc0-v1",
+    "style_profile": "rigged-hand-illustration-v1"
+  },
+  "sample_id": "F_05",
+  "schema": "fingerspelling-illustration-baseline/1.0",
+  "source_sha256": {
+    "body.json": "d291b0bf108bc5b0c26f4e21c6a2b101434e6ef8aaa9bfcd6c40697767412e6d",
+    "left_hand.json": "9b7df478628bcd19fb33a205988d46e88b922bd082d66395bc55ab51306aaa3f",
+    "right_hand.json": "91cfa9f589961baaffd9c87e6bc77083dcbce1c0617476cc1af6ef2c091a8013"
+  },
+  "svg_sha256": "ebf0a7606345c7593b251366acf1aec811d34c8b43ef2df58cec8d374ba3afea"
+}

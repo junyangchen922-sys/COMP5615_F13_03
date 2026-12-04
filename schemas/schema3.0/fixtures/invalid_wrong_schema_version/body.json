@@ -1,0 +1,77 @@
+{
+  "schema_version": "2.0",
+  "type": "sign_pose",
+  "sign_language": "ASL",
+  "symbol": "A",
+  "coordinate_system": {
+    "space": "world",
+    "frame": "signer_world_v1",
+    "units": "meter",
+    "origin": "midpoint(left_hip,right_hip)",
+    "x_axis": "signer_right",
+    "y_axis": "up",
+    "z_axis": "away_from_viewer",
+    "axis_handedness": "right-handed"
+  },
+  "hands": {
+    "left": {
+      "file": "left_hand.json"
+    },
+    "right": {
+      "file": "right_hand.json"
+    }
+  },
+  "body": {
+    "data_status": "default",
+    "landmarks": [
+      {
+        "id": 11,
+        "x": -0.2,
+        "y": 0.55,
+        "z": 0.0
+      },
+      {
+        "id": 12,
+        "x": 0.2,
+        "y": 0.55,
+        "z": 0.0
+      },
+      {
+        "id": 13,
+        "x": -0.38,
+        "y": 0.42,
+        "z": -0.04
+      },
+      {
+        "id": 14,
+        "x": 0.38,
+        "y": 0.42,
+        "z": -0.04
+      },
+      {
+        "id": 15,
+        "x": -0.24,
+        "y": 0.38,
+        "z": -0.1
+      },
+      {
+        "id": 16,
+        "x": 0.24,
+        "y": 0.38,
+        "z": -0.1
+      },
+      {
+        "id": 23,
+        "x": -0.15,
+        "y": 0.0,
+        "z": 0.0
+      },
+      {
+        "id": 24,
+        "x": 0.15,
+        "y": 0.0,
+        "z": 0.0
+      }
+    ]
+  }
+}

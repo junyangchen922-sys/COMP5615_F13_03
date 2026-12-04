@@ -1,0 +1,50 @@
+{
+  "asset_version": "opengameart-fps-arms-cc0-v2",
+  "coordinate_system": "signer_world_v1",
+  "files": {
+    "LICENSE.txt": "85103b3364210c1e51e8707f63c209335d90c53d16601f66691401d98bc0c2eb",
+    "crease_curves.json": "35f9bf7ed980c8b0f4246d0e1bbc555ba5fd4fa107ee41ffb83ec650aaef4a65",
+    "joint_mapping.json": "d02dd5d0730f1463307836b4103960068919ba6cb04183e38c64ab519a0ea76a",
+    "left_hand.npz": "f99b8858304259dfc7dd6ee781f654117bd51342e062c7de10230526e995a17d",
+    "material_profile.json": "ab27887e33bf3a2788f3ec6e5b5cc460c686bfe9964b3a2122a05ab372bf0719",
+    "rig.json": "9e25f6b7a6a65f2f50535fe3cf916434cd34d33d1ef8b7e629d576e75016259c",
+    "right_hand.npz": "f187e859f4cf0080ea307ebdf1e3bb78f1fc78e4f39bc16771eef81ce099173f",
+    "semantic_regions.json": "8f0b59968f8bf311189925ce7ad00896309162d8ab921f6dc20539642dd51202"
+  },
+  "geometry": {
+    "left": {
+      "boundary_edges": 42,
+      "connected_components": 1,
+      "cuff_edges": 34,
+      "degenerate_triangles": 0,
+      "non_manifold_edges": 0,
+      "triangles": 13548,
+      "vertices": 6796
+    },
+    "right": {
+      "boundary_edges": 42,
+      "connected_components": 1,
+      "cuff_edges": 34,
+      "degenerate_triangles": 0,
+      "non_manifold_edges": 0,
+      "triangles": 13548,
+      "vertices": 6796
+    }
+  },
+  "licence": {
+    "license_file": "LICENSE.txt",
+    "redistributable": true,
+    "source_url": "https://lpc.opengameart.org/content/fps-arms-rigged-only",
+    "spdx": "CC0-1.0"
+  },
+  "schema": "fingerspelling-rigged-hand-asset/2.0",
+  "source": {
+    "builder": "scripts/build_hand_asset_v2.py",
+    "parent_asset": "opengameart-fps-arms-cc0-v1",
+    "parent_manifest_sha256": "72ccdb7cbadc204e92b11077552357934d68de61fdbe3690c7459e65cd249930",
+    "subdivision": "loop-v1",
+    "subdivision_levels": 1,
+    "weight_interpolation": "loop-top4-normalized-v1"
+  },
+  "units": "meter"
+}

@@ -1,0 +1,36 @@
+{
+  "asset_version": "opengameart-fps-arms-cc0-v1",
+  "coordinate_system": "signer_world_v1",
+  "files": {
+    "LICENSE.txt": "85103b3364210c1e51e8707f63c209335d90c53d16601f66691401d98bc0c2eb",
+    "crease_curves.json": "35f9bf7ed980c8b0f4246d0e1bbc555ba5fd4fa107ee41ffb83ec650aaef4a65",
+    "joint_mapping.json": "d02dd5d0730f1463307836b4103960068919ba6cb04183e38c64ab519a0ea76a",
+    "left_hand.npz": "6b97d6d8a5247c14af56ec2066ef3627bd18d79ca5bb43cec10ed9e9f12f8646",
+    "material_profile.json": "1f929611957c8c6a7b9043de5969a786367e331d54c664ae892feb6f07497b33",
+    "rig.json": "9e25f6b7a6a65f2f50535fe3cf916434cd34d33d1ef8b7e629d576e75016259c",
+    "right_hand.npz": "7008da92b7244827b0c702ddd47abdd65f32ff7ea04aa73b81446827f6ae2775"
+  },
+  "geometry": {
+    "left": {
+      "triangles": 3387,
+      "vertices": 1705
+    },
+    "right": {
+      "triangles": 3387,
+      "vertices": 1705
+    }
+  },
+  "licence": {
+    "license_file": "LICENSE.txt",
+    "redistributable": true,
+    "source_url": "https://lpc.opengameart.org/content/fps-arms-rigged-only",
+    "spdx": "CC0-1.0"
+  },
+  "schema": "fingerspelling-rigged-hand-asset/1.0",
+  "source": {
+    "archive_sha256": "31f6c7bd5caea8856c4aafca8461f38a3c8bfdd3d8f05c898e403b9475e54562",
+    "blend_file": "FPS ARMS RIG 1.blend",
+    "converter": "scripts/blender/convert_fps_arms_asset.py"
+  },
+  "units": "meter"
+}

@@ -1,0 +1,131 @@
+[
+  {
+    "id": "open",
+    "kind": "native-author-neutral-unit-thumb",
+    "remove_thumb_pose_scale": true
+  },
+  {
+    "id": "bind-rest",
+    "kind": "native-bind-reference",
+    "bind_rest": true,
+    "remove_thumb_pose_scale": true
+  },
+  {
+    "id": "index-coordinated-25",
+    "kind": "native-independent-basic-action",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone": [
+        -20.0,
+        0,
+        0
+      ],
+      "Bone.001": [
+        -25.0,
+        0,
+        0
+      ],
+      "Bone.002": [
+        -16.25,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "thumb-opposition-10",
+    "kind": "native-independent-staged-opposition",
+    "remove_thumb_pose_scale": true,
+    "mirror_yz": true,
+    "deltas": {
+      "Bone.021": [
+        -10,
+        0,
+        -5.0
+      ],
+      "Bone.017": [
+        -5.0,
+        0,
+        0
+      ],
+      "Bone.018": [
+        -6.0,
+        0,
+        0
+      ],
+      "Bone.019": [
+        -4.0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "thumb-open-20",
+    "kind": "native-independent-thumb-opening",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.021": [
+        20,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "thumb-opposition-20",
+    "kind": "native-independent-staged-opposition",
+    "remove_thumb_pose_scale": true,
+    "mirror_yz": true,
+    "deltas": {
+      "Bone.021": [
+        -20,
+        0,
+        -10.0
+      ],
+      "Bone.017": [
+        -10.0,
+        0,
+        0
+      ],
+      "Bone.018": [
+        -12.0,
+        0,
+        0
+      ],
+      "Bone.019": [
+        -8.0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "thumb-opposition-30",
+    "kind": "native-independent-staged-opposition",
+    "remove_thumb_pose_scale": true,
+    "mirror_yz": true,
+    "deltas": {
+      "Bone.021": [
+        -30,
+        0,
+        -15.0
+      ],
+      "Bone.017": [
+        -15.0,
+        0,
+        0
+      ],
+      "Bone.018": [
+        -18.0,
+        0,
+        0
+      ],
+      "Bone.019": [
+        -12.0,
+        0,
+        0
+      ]
+    }
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "allowed_presentation_layer_orders": [
+    "keep-all",
+    "left-over-right",
+    "right-over-left"
+  ],
+  "contact_candidates": [
+    {
+      "left_landmark": 0,
+      "right_landmark": 6,
+      "source_distance_px": 9.076649
+    }
+  ],
+  "language": "BSL",
+  "pose_review": "pending",
+  "publication_ready": false,
+  "required_detail_kinds": [
+    "joint-crease"
+  ],
+  "sample_id": "M_05",
+  "schema": "fingerspelling-illustration-golden-expectation/1.0",
+  "style_review": "pending",
+  "symbol": "M",
+  "visible_hands": [
+    "left",
+    "right"
+  ]
+}

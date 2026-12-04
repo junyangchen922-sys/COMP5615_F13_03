@@ -1,0 +1,12 @@
+{
+  "reason": "B improves long contour and elongated microhole, but 3 smoothing attempts alter white-region connectivity; tight-fit small and large boundaries without changing threshold/topology rule",
+  "changes": {
+    "fit_sampling_scale": "0.5 native pixel units, independent of image width",
+    "fit_error": "0.35 native pixels",
+    "sigma": "0.3 native pixels",
+    "tiny_paths": "periodic bounded cubic instead of unconditional polygon; same raw boundary, error<=0.2 native pixel, sigma<=0.12"
+  },
+  "unchanged": "B grayscale boundary estimates and binary source, original image, output viewBox, strict black/white identities",
+  "number_of_configs": 1,
+  "not_M02S_adoption": true
+}

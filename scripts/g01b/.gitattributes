@@ -1,0 +1,2 @@
+# Preserve exact bytes used by frozen request and implementation hashes.
+* -text

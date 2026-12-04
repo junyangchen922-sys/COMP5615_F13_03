@@ -1,0 +1,12 @@
+# D01 validated overlay; use after the repository's normal environment setup.
+# No model/asset download is performed by this file.
+PySide6==6.11.2
+pyvista==0.46.5
+pyvistaqt==0.11.4
+vtk==9.5.2
+numpy==1.26.4
+scipy==1.17.1
+Pillow==12.3.0
+requests==2.34.2
+opencv-python==4.11.0.86
+mediapipe==1.0.1

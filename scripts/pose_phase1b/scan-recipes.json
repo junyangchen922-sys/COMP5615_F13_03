@@ -1,0 +1,2167 @@
+[
+  {
+    "id": "open",
+    "kind": "native-author-offsets-fixed-unit-thumb",
+    "remove_thumb_pose_scale": true
+  },
+  {
+    "id": "scan-palm_index-X--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.012": [
+        -8,
+        0,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.012",
+      "runtime_bone_stem": "palm_index",
+      "native_axis": 0,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-palm_index-X-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.012": [
+        8,
+        0,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.012",
+      "runtime_bone_stem": "palm_index",
+      "native_axis": 0,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-palm_index-Y--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.012": [
+        0,
+        -8,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.012",
+      "runtime_bone_stem": "palm_index",
+      "native_axis": 1,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-palm_index-Y-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.012": [
+        0,
+        8,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.012",
+      "runtime_bone_stem": "palm_index",
+      "native_axis": 1,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-palm_index-Z--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.012": [
+        0,
+        0,
+        -8
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.012",
+      "runtime_bone_stem": "palm_index",
+      "native_axis": 2,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-palm_index-Z-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.012": [
+        0,
+        0,
+        8
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.012",
+      "runtime_bone_stem": "palm_index",
+      "native_axis": 2,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-f_index.01-X--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone": [
+        -8,
+        0,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone",
+      "runtime_bone_stem": "f_index.01",
+      "native_axis": 0,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-f_index.01-X-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone": [
+        8,
+        0,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone",
+      "runtime_bone_stem": "f_index.01",
+      "native_axis": 0,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-f_index.01-Y--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone": [
+        0,
+        -8,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone",
+      "runtime_bone_stem": "f_index.01",
+      "native_axis": 1,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-f_index.01-Y-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone": [
+        0,
+        8,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone",
+      "runtime_bone_stem": "f_index.01",
+      "native_axis": 1,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-f_index.01-Z--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone": [
+        0,
+        0,
+        -8
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone",
+      "runtime_bone_stem": "f_index.01",
+      "native_axis": 2,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-f_index.01-Z-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone": [
+        0,
+        0,
+        8
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone",
+      "runtime_bone_stem": "f_index.01",
+      "native_axis": 2,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-f_index.02-X--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.001": [
+        -8,
+        0,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.001",
+      "runtime_bone_stem": "f_index.02",
+      "native_axis": 0,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-f_index.02-X-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.001": [
+        8,
+        0,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.001",
+      "runtime_bone_stem": "f_index.02",
+      "native_axis": 0,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-f_index.02-Y--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.001": [
+        0,
+        -8,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.001",
+      "runtime_bone_stem": "f_index.02",
+      "native_axis": 1,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-f_index.02-Y-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.001": [
+        0,
+        8,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.001",
+      "runtime_bone_stem": "f_index.02",
+      "native_axis": 1,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-f_index.02-Z--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.001": [
+        0,
+        0,
+        -8
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.001",
+      "runtime_bone_stem": "f_index.02",
+      "native_axis": 2,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-f_index.02-Z-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.001": [
+        0,
+        0,
+        8
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.001",
+      "runtime_bone_stem": "f_index.02",
+      "native_axis": 2,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-f_index.03-X--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.002": [
+        -8,
+        0,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.002",
+      "runtime_bone_stem": "f_index.03",
+      "native_axis": 0,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-f_index.03-X-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.002": [
+        8,
+        0,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.002",
+      "runtime_bone_stem": "f_index.03",
+      "native_axis": 0,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-f_index.03-Y--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.002": [
+        0,
+        -8,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.002",
+      "runtime_bone_stem": "f_index.03",
+      "native_axis": 1,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-f_index.03-Y-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.002": [
+        0,
+        8,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.002",
+      "runtime_bone_stem": "f_index.03",
+      "native_axis": 1,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-f_index.03-Z--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.002": [
+        0,
+        0,
+        -8
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.002",
+      "runtime_bone_stem": "f_index.03",
+      "native_axis": 2,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-f_index.03-Z-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.002": [
+        0,
+        0,
+        8
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.002",
+      "runtime_bone_stem": "f_index.03",
+      "native_axis": 2,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-palm_middle-X--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.013": [
+        -8,
+        0,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.013",
+      "runtime_bone_stem": "palm_middle",
+      "native_axis": 0,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-palm_middle-X-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.013": [
+        8,
+        0,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.013",
+      "runtime_bone_stem": "palm_middle",
+      "native_axis": 0,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-palm_middle-Y--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.013": [
+        0,
+        -8,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.013",
+      "runtime_bone_stem": "palm_middle",
+      "native_axis": 1,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-palm_middle-Y-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.013": [
+        0,
+        8,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.013",
+      "runtime_bone_stem": "palm_middle",
+      "native_axis": 1,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-palm_middle-Z--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.013": [
+        0,
+        0,
+        -8
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.013",
+      "runtime_bone_stem": "palm_middle",
+      "native_axis": 2,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-palm_middle-Z-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.013": [
+        0,
+        0,
+        8
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.013",
+      "runtime_bone_stem": "palm_middle",
+      "native_axis": 2,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-f_middle.01-X--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.003": [
+        -8,
+        0,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.003",
+      "runtime_bone_stem": "f_middle.01",
+      "native_axis": 0,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-f_middle.01-X-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.003": [
+        8,
+        0,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.003",
+      "runtime_bone_stem": "f_middle.01",
+      "native_axis": 0,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-f_middle.01-Y--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.003": [
+        0,
+        -8,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.003",
+      "runtime_bone_stem": "f_middle.01",
+      "native_axis": 1,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-f_middle.01-Y-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.003": [
+        0,
+        8,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.003",
+      "runtime_bone_stem": "f_middle.01",
+      "native_axis": 1,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-f_middle.01-Z--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.003": [
+        0,
+        0,
+        -8
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.003",
+      "runtime_bone_stem": "f_middle.01",
+      "native_axis": 2,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-f_middle.01-Z-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.003": [
+        0,
+        0,
+        8
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.003",
+      "runtime_bone_stem": "f_middle.01",
+      "native_axis": 2,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-f_middle.02-X--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.004": [
+        -8,
+        0,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.004",
+      "runtime_bone_stem": "f_middle.02",
+      "native_axis": 0,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-f_middle.02-X-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.004": [
+        8,
+        0,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.004",
+      "runtime_bone_stem": "f_middle.02",
+      "native_axis": 0,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-f_middle.02-Y--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.004": [
+        0,
+        -8,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.004",
+      "runtime_bone_stem": "f_middle.02",
+      "native_axis": 1,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-f_middle.02-Y-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.004": [
+        0,
+        8,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.004",
+      "runtime_bone_stem": "f_middle.02",
+      "native_axis": 1,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-f_middle.02-Z--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.004": [
+        0,
+        0,
+        -8
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.004",
+      "runtime_bone_stem": "f_middle.02",
+      "native_axis": 2,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-f_middle.02-Z-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.004": [
+        0,
+        0,
+        8
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.004",
+      "runtime_bone_stem": "f_middle.02",
+      "native_axis": 2,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-f_middle.03-X--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.005": [
+        -8,
+        0,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.005",
+      "runtime_bone_stem": "f_middle.03",
+      "native_axis": 0,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-f_middle.03-X-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.005": [
+        8,
+        0,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.005",
+      "runtime_bone_stem": "f_middle.03",
+      "native_axis": 0,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-f_middle.03-Y--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.005": [
+        0,
+        -8,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.005",
+      "runtime_bone_stem": "f_middle.03",
+      "native_axis": 1,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-f_middle.03-Y-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.005": [
+        0,
+        8,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.005",
+      "runtime_bone_stem": "f_middle.03",
+      "native_axis": 1,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-f_middle.03-Z--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.005": [
+        0,
+        0,
+        -8
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.005",
+      "runtime_bone_stem": "f_middle.03",
+      "native_axis": 2,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-f_middle.03-Z-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.005": [
+        0,
+        0,
+        8
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.005",
+      "runtime_bone_stem": "f_middle.03",
+      "native_axis": 2,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-palm_ring-X--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.014": [
+        -8,
+        0,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.014",
+      "runtime_bone_stem": "palm_ring",
+      "native_axis": 0,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-palm_ring-X-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.014": [
+        8,
+        0,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.014",
+      "runtime_bone_stem": "palm_ring",
+      "native_axis": 0,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-palm_ring-Y--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.014": [
+        0,
+        -8,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.014",
+      "runtime_bone_stem": "palm_ring",
+      "native_axis": 1,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-palm_ring-Y-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.014": [
+        0,
+        8,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.014",
+      "runtime_bone_stem": "palm_ring",
+      "native_axis": 1,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-palm_ring-Z--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.014": [
+        0,
+        0,
+        -8
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.014",
+      "runtime_bone_stem": "palm_ring",
+      "native_axis": 2,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-palm_ring-Z-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.014": [
+        0,
+        0,
+        8
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.014",
+      "runtime_bone_stem": "palm_ring",
+      "native_axis": 2,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-f_ring.01-X--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.006": [
+        -8,
+        0,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.006",
+      "runtime_bone_stem": "f_ring.01",
+      "native_axis": 0,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-f_ring.01-X-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.006": [
+        8,
+        0,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.006",
+      "runtime_bone_stem": "f_ring.01",
+      "native_axis": 0,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-f_ring.01-Y--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.006": [
+        0,
+        -8,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.006",
+      "runtime_bone_stem": "f_ring.01",
+      "native_axis": 1,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-f_ring.01-Y-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.006": [
+        0,
+        8,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.006",
+      "runtime_bone_stem": "f_ring.01",
+      "native_axis": 1,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-f_ring.01-Z--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.006": [
+        0,
+        0,
+        -8
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.006",
+      "runtime_bone_stem": "f_ring.01",
+      "native_axis": 2,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-f_ring.01-Z-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.006": [
+        0,
+        0,
+        8
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.006",
+      "runtime_bone_stem": "f_ring.01",
+      "native_axis": 2,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-f_ring.02-X--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.007": [
+        -8,
+        0,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.007",
+      "runtime_bone_stem": "f_ring.02",
+      "native_axis": 0,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-f_ring.02-X-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.007": [
+        8,
+        0,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.007",
+      "runtime_bone_stem": "f_ring.02",
+      "native_axis": 0,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-f_ring.02-Y--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.007": [
+        0,
+        -8,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.007",
+      "runtime_bone_stem": "f_ring.02",
+      "native_axis": 1,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-f_ring.02-Y-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.007": [
+        0,
+        8,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.007",
+      "runtime_bone_stem": "f_ring.02",
+      "native_axis": 1,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-f_ring.02-Z--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.007": [
+        0,
+        0,
+        -8
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.007",
+      "runtime_bone_stem": "f_ring.02",
+      "native_axis": 2,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-f_ring.02-Z-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.007": [
+        0,
+        0,
+        8
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.007",
+      "runtime_bone_stem": "f_ring.02",
+      "native_axis": 2,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-f_ring.03-X--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.008": [
+        -8,
+        0,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.008",
+      "runtime_bone_stem": "f_ring.03",
+      "native_axis": 0,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-f_ring.03-X-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.008": [
+        8,
+        0,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.008",
+      "runtime_bone_stem": "f_ring.03",
+      "native_axis": 0,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-f_ring.03-Y--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.008": [
+        0,
+        -8,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.008",
+      "runtime_bone_stem": "f_ring.03",
+      "native_axis": 1,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-f_ring.03-Y-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.008": [
+        0,
+        8,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.008",
+      "runtime_bone_stem": "f_ring.03",
+      "native_axis": 1,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-f_ring.03-Z--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.008": [
+        0,
+        0,
+        -8
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.008",
+      "runtime_bone_stem": "f_ring.03",
+      "native_axis": 2,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-f_ring.03-Z-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.008": [
+        0,
+        0,
+        8
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.008",
+      "runtime_bone_stem": "f_ring.03",
+      "native_axis": 2,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-palm_pinky-X--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.015": [
+        -8,
+        0,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.015",
+      "runtime_bone_stem": "palm_pinky",
+      "native_axis": 0,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-palm_pinky-X-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.015": [
+        8,
+        0,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.015",
+      "runtime_bone_stem": "palm_pinky",
+      "native_axis": 0,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-palm_pinky-Y--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.015": [
+        0,
+        -8,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.015",
+      "runtime_bone_stem": "palm_pinky",
+      "native_axis": 1,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-palm_pinky-Y-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.015": [
+        0,
+        8,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.015",
+      "runtime_bone_stem": "palm_pinky",
+      "native_axis": 1,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-palm_pinky-Z--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.015": [
+        0,
+        0,
+        -8
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.015",
+      "runtime_bone_stem": "palm_pinky",
+      "native_axis": 2,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-palm_pinky-Z-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.015": [
+        0,
+        0,
+        8
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.015",
+      "runtime_bone_stem": "palm_pinky",
+      "native_axis": 2,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-f_pinky.01-X--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.009": [
+        -8,
+        0,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.009",
+      "runtime_bone_stem": "f_pinky.01",
+      "native_axis": 0,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-f_pinky.01-X-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.009": [
+        8,
+        0,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.009",
+      "runtime_bone_stem": "f_pinky.01",
+      "native_axis": 0,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-f_pinky.01-Y--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.009": [
+        0,
+        -8,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.009",
+      "runtime_bone_stem": "f_pinky.01",
+      "native_axis": 1,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-f_pinky.01-Y-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.009": [
+        0,
+        8,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.009",
+      "runtime_bone_stem": "f_pinky.01",
+      "native_axis": 1,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-f_pinky.01-Z--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.009": [
+        0,
+        0,
+        -8
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.009",
+      "runtime_bone_stem": "f_pinky.01",
+      "native_axis": 2,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-f_pinky.01-Z-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.009": [
+        0,
+        0,
+        8
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.009",
+      "runtime_bone_stem": "f_pinky.01",
+      "native_axis": 2,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-f_pinky.02-X--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.010": [
+        -8,
+        0,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.010",
+      "runtime_bone_stem": "f_pinky.02",
+      "native_axis": 0,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-f_pinky.02-X-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.010": [
+        8,
+        0,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.010",
+      "runtime_bone_stem": "f_pinky.02",
+      "native_axis": 0,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-f_pinky.02-Y--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.010": [
+        0,
+        -8,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.010",
+      "runtime_bone_stem": "f_pinky.02",
+      "native_axis": 1,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-f_pinky.02-Y-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.010": [
+        0,
+        8,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.010",
+      "runtime_bone_stem": "f_pinky.02",
+      "native_axis": 1,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-f_pinky.02-Z--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.010": [
+        0,
+        0,
+        -8
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.010",
+      "runtime_bone_stem": "f_pinky.02",
+      "native_axis": 2,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-f_pinky.02-Z-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.010": [
+        0,
+        0,
+        8
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.010",
+      "runtime_bone_stem": "f_pinky.02",
+      "native_axis": 2,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-f_pinky.03-X--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.011": [
+        -8,
+        0,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.011",
+      "runtime_bone_stem": "f_pinky.03",
+      "native_axis": 0,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-f_pinky.03-X-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.011": [
+        8,
+        0,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.011",
+      "runtime_bone_stem": "f_pinky.03",
+      "native_axis": 0,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-f_pinky.03-Y--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.011": [
+        0,
+        -8,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.011",
+      "runtime_bone_stem": "f_pinky.03",
+      "native_axis": 1,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-f_pinky.03-Y-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.011": [
+        0,
+        8,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.011",
+      "runtime_bone_stem": "f_pinky.03",
+      "native_axis": 1,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-f_pinky.03-Z--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.011": [
+        0,
+        0,
+        -8
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.011",
+      "runtime_bone_stem": "f_pinky.03",
+      "native_axis": 2,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-f_pinky.03-Z-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.011": [
+        0,
+        0,
+        8
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.011",
+      "runtime_bone_stem": "f_pinky.03",
+      "native_axis": 2,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-palm_thumb-X--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.021": [
+        -8,
+        0,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.021",
+      "runtime_bone_stem": "palm_thumb",
+      "native_axis": 0,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-palm_thumb-X-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.021": [
+        8,
+        0,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.021",
+      "runtime_bone_stem": "palm_thumb",
+      "native_axis": 0,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-palm_thumb-Y--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.021": [
+        0,
+        -8,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.021",
+      "runtime_bone_stem": "palm_thumb",
+      "native_axis": 1,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-palm_thumb-Y-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.021": [
+        0,
+        8,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.021",
+      "runtime_bone_stem": "palm_thumb",
+      "native_axis": 1,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-palm_thumb-Z--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.021": [
+        0,
+        0,
+        -8
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.021",
+      "runtime_bone_stem": "palm_thumb",
+      "native_axis": 2,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-palm_thumb-Z-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.021": [
+        0,
+        0,
+        8
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.021",
+      "runtime_bone_stem": "palm_thumb",
+      "native_axis": 2,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-thumb.01-X--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.017": [
+        -8,
+        0,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.017",
+      "runtime_bone_stem": "thumb.01",
+      "native_axis": 0,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-thumb.01-X-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.017": [
+        8,
+        0,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.017",
+      "runtime_bone_stem": "thumb.01",
+      "native_axis": 0,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-thumb.01-Y--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.017": [
+        0,
+        -8,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.017",
+      "runtime_bone_stem": "thumb.01",
+      "native_axis": 1,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-thumb.01-Y-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.017": [
+        0,
+        8,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.017",
+      "runtime_bone_stem": "thumb.01",
+      "native_axis": 1,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-thumb.01-Z--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.017": [
+        0,
+        0,
+        -8
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.017",
+      "runtime_bone_stem": "thumb.01",
+      "native_axis": 2,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-thumb.01-Z-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.017": [
+        0,
+        0,
+        8
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.017",
+      "runtime_bone_stem": "thumb.01",
+      "native_axis": 2,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-thumb.02-X--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.018": [
+        -8,
+        0,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.018",
+      "runtime_bone_stem": "thumb.02",
+      "native_axis": 0,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-thumb.02-X-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.018": [
+        8,
+        0,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.018",
+      "runtime_bone_stem": "thumb.02",
+      "native_axis": 0,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-thumb.02-Y--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.018": [
+        0,
+        -8,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.018",
+      "runtime_bone_stem": "thumb.02",
+      "native_axis": 1,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-thumb.02-Y-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.018": [
+        0,
+        8,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.018",
+      "runtime_bone_stem": "thumb.02",
+      "native_axis": 1,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-thumb.02-Z--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.018": [
+        0,
+        0,
+        -8
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.018",
+      "runtime_bone_stem": "thumb.02",
+      "native_axis": 2,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-thumb.02-Z-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.018": [
+        0,
+        0,
+        8
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.018",
+      "runtime_bone_stem": "thumb.02",
+      "native_axis": 2,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-thumb.03-X--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.019": [
+        -8,
+        0,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.019",
+      "runtime_bone_stem": "thumb.03",
+      "native_axis": 0,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-thumb.03-X-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.019": [
+        8,
+        0,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.019",
+      "runtime_bone_stem": "thumb.03",
+      "native_axis": 0,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-thumb.03-Y--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.019": [
+        0,
+        -8,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.019",
+      "runtime_bone_stem": "thumb.03",
+      "native_axis": 1,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-thumb.03-Y-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.019": [
+        0,
+        8,
+        0
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.019",
+      "runtime_bone_stem": "thumb.03",
+      "native_axis": 1,
+      "degrees": 8
+    }
+  },
+  {
+    "id": "scan-thumb.03-Z--8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.019": [
+        0,
+        0,
+        -8
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.019",
+      "runtime_bone_stem": "thumb.03",
+      "native_axis": 2,
+      "degrees": -8
+    }
+  },
+  {
+    "id": "scan-thumb.03-Z-+8",
+    "kind": "independent-native-local-axis-scan",
+    "remove_thumb_pose_scale": true,
+    "deltas": {
+      "Bone.019": [
+        0,
+        0,
+        8
+      ]
+    },
+    "scan": {
+      "source_bone": "Bone.019",
+      "runtime_bone_stem": "thumb.03",
+      "native_axis": 2,
+      "degrees": 8
+    }
+  }
+]

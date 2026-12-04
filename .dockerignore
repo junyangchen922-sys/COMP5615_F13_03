@@ -1,0 +1,9 @@
+.git
+.venv*
+output
+releases
+.d01.local.json
+__pycache__
+.pytest_cache
+models
+_DATA

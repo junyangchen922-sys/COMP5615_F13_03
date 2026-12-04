@@ -1,0 +1,32 @@
+{
+  "cases": [
+    {
+      "id": "E_05",
+      "audit": "output/pose-depth-illustration/real/E_05/input-audit.json",
+      "render_manifest": "output/pose-depth-illustration/real/E_05/render-only/manifest.json",
+      "pose": "output/pose-depth-illustration/real/E_05/render-only/pose.npz",
+      "shaded": "output/line-readability/shaded.png",
+      "structure": "output/line-readability/structure-conservative.svg",
+      "baseline": "output/line-readability/final.svg",
+      "baseline_lock": "output/line-readability/input-lock.json",
+      "known_defects": [
+        "folded digit crowding and intersections",
+        "native thenar groove",
+        "unknown cross-hand depth"
+      ]
+    },
+    {
+      "id": "F_05",
+      "audit": "output/pose-depth-illustration/real/F_05/input-audit.json",
+      "render_manifest": "output/pose-depth-illustration/real/F_05/render-only/manifest.json",
+      "pose": "output/pose-depth-illustration/real/F_05/render-only/pose.npz",
+      "shaded": "output/pose-depth-illustration/real/F_05/render-only/shaded.png",
+      "structure": "output/pose-depth-illustration/real/F_05/render-only/structure.svg",
+      "baseline": "output/pose-depth-illustration/real/F_05/render-only/final.svg",
+      "known_defects": [
+        "native thenar groove",
+        "frozen independent fit, unvalidated overlap and cross-hand depth"
+      ]
+    }
+  ]
+}

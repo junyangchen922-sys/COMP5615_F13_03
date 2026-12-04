@@ -1,0 +1,8 @@
+{
+  "region": "singapore",
+  "model": "qwen-image-2.0-pro-2026-06-22",
+  "checked_at_utc": "REPLACE_ONLY_AFTER_CHECKING_THE_PROVIDER_CONSOLE",
+  "remaining_images": 0,
+  "server_free_quota_only_effective": false,
+  "user_confirmed": false
+}

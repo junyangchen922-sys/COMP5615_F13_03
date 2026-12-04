@@ -1,0 +1,12 @@
+{
+  "candidate": "RV1-1",
+  "reason": "Both target connections are ambiguous in source. Unfitted grayscale boundaries retain exterior white8 connection; fitting creates isolated white regions. Limit repair to detected fitted closures supported by both original and unfitted exterior white.",
+  "method": "Replace only nearby cubic segments by endpoint-preserving pieces of the already computed unfitted boundary, bounded by sampled1nativepixel displacement and1.5x node limit.",
+  "radius_native_pixels": 6,
+  "max_displacement_native_pixels": 1,
+  "no_letter_or_roi_input": true,
+  "preserve_tiny_hole_paths": true,
+  "C1_or_C2_used": false,
+  "candidate_limit_remaining": 1,
+  "acceptance": "Per preregistered tiers; fallback alone is not success"
+}

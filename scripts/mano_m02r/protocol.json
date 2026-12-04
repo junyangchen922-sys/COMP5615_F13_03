@@ -1,0 +1,92 @@
+{
+  "experiment": "M02-R-v01",
+  "plan": "A",
+  "max_new_POSTs": 1,
+  "n": 1,
+  "case": "E_05",
+  "selection_reason": "Existing traceable sample with long contour, nail and palm marks, fingertip contact and narrow finger gaps",
+  "historical_png": "output/g01b/deliverables/E_05/candidate.png",
+  "historical_png_sha256": "540eb3b2926c97625543ae413d496dbf4f25574f07b0033a070bd31d7f9e361d",
+  "historical_size": [
+    1024,
+    1024
+  ],
+  "historical_request_fingerprint": "22fb7e5ad0d4507c8550940ad5724e193b70227edfe45d76646266b215869729",
+  "historical_request_id": "ff1becb1-8027-9769-ae6d-d85859e76ada",
+  "model": "qwen-image-2.0-pro-2026-06-22",
+  "region": "singapore",
+  "new_size": "2048*2048",
+  "same_seed": 7391,
+  "only_HTTP_payload_difference": "parameters.size",
+  "reference_model": "Historical Hands Rigged; NOT new MANO/M02-G references",
+  "randomness_limit": "Same seed does not guarantee identical content across size or service time",
+  "trace": "Frozen M02 v04, no M02-S candidate adoption; PNG normalized to 1024 with Lanczos before trace",
+  "trace_config": "scripts/mano_m02/trace-v04.json",
+  "regions": {
+    "long_outline": [
+      540,
+      600,
+      585,
+      765
+    ],
+    "tip_turn": [
+      525,
+      335,
+      570,
+      390
+    ],
+    "narrow_gap": [
+      595,
+      390,
+      660,
+      480
+    ],
+    "fine_marks": [
+      580,
+      495,
+      665,
+      640
+    ],
+    "junction_micro": [
+      470,
+      435,
+      555,
+      550
+    ]
+  },
+  "region_policy": "Preselected normalized regions. If composition changes, retain fixed crops and record semantic mismatch; no automatic registration",
+  "locked_files": {
+    "output/g01b/deliverables/E_05/candidate.png": "540eb3b2926c97625543ae413d496dbf4f25574f07b0033a070bd31d7f9e361d",
+    "output/g01b/prepared/E_05/prepared.json": "00f41e1282f6e16a6b12d2bbcb3c3f2272c9629fa5e428b27a0c3dccd4ff4a2d",
+    "output/g01b/prepared/E_05/config.json": "b726dc3ed5ed319342b4a26130a1157d89baf7c6be79f2d6b38378e076b50a6a",
+    "output/g01b/prepared/E_05/prompt.txt": "d9bdff83bae9650e3861efb0cd10182297818344b7dd08adda4962df71cd35db",
+    "scripts/mano_m02/trace-v04.json": "da7dcf2b327f7cad5accf02376bd0081adc543dd439f5a033a8df20f6a3f9a2d",
+    "output/mano-m02r/prepared-2048/prepared.json": "4c245b90bbaf194dd184933f5cd8a955494c4832ff7ed4f4a76de35ee5734a92",
+    "output/mano-m02r/prepared-2048/config.json": "8d2beefe2b8917411bdf655e3f4958f8279dd0fd6f11188b959ce9a84afdb026",
+    "output/g01b/prepared/E_05/photo.png": "301048b78969a0a81baca6568ce4cf2fa2d6d0b7fd19a3272283c9f8bab1b09a",
+    "output/g01b/prepared/E_05/shaded.png": "a2314a09478c6ee8afa30facb99f2bbdf205003291cbdd419dccc835ca74b411",
+    "output/g01b/prepared/E_05/structure.png": "e6f1e104742b373573a631791139985355955e06e7956383064782aa1bb50e71",
+    "output/mano-m02r/prepared-2048/photo.png": "301048b78969a0a81baca6568ce4cf2fa2d6d0b7fd19a3272283c9f8bab1b09a",
+    "output/mano-m02r/prepared-2048/shaded.png": "a2314a09478c6ee8afa30facb99f2bbdf205003291cbdd419dccc835ca74b411",
+    "output/mano-m02r/prepared-2048/structure.png": "e6f1e104742b373573a631791139985355955e06e7956383064782aa1bb50e71",
+    "output/mano-m02r/prepared-2048/prompt.txt": "d9bdff83bae9650e3861efb0cd10182297818344b7dd08adda4962df71cd35db",
+    "scripts/mano_m02/common.py": "93716d305b5eece24daaf7e3e7f4a96a1da8027bb935480b9d6987f54480ab2f",
+    "scripts/mano_m02/curves.py": "66e5b0d40ac1245b9621bf9eaec992d9dfe2ad3daa69da0ce5b20a7138228f8e",
+    "scripts/mano_m02/deliver.py": "460d2f30314201ab979d3d3be7a833d869aedafc1420c06f8b53121dbc7518cd",
+    "scripts/mano_m02/direct.py": "c8e5ba707ec3c72c09128495ee97f5cc81592329830e9529b1ed1228701152c3",
+    "scripts/mano_m02/freeze.py": "c5a20db7164afa0631150b5845d186ffb720b9dcd327345aeeee2f2275b25490",
+    "scripts/mano_m02/generation.py": "5ef421e16caa1781317392eadb18fad139d2baa7f61474ac2f3d16b33a999d98",
+    "scripts/mano_m02/quality.py": "77eb6fe444a5479e89d1eb7a8ea7fdee6e2dac7269d10e1769129349c7aa1d7c",
+    "scripts/mano_m02/smooth_trace.py": "4a281bb38d54e2638dbe9d339536efa75ab275cb7f5b1c62bd9069dac7b2dba0",
+    "scripts/mano_m02/test_m02.py": "d7c0daf7064df839de1f11f77165b86ae0819b6c3918df4edde895c025ba5b4a",
+    "scripts/mano_m02/__init__.py": "b017bf42381e43959701651d9ad2f940025685d086558d9e7dbd7a16ea7f85b6",
+    "scripts/g01b/client.py": "1e97de891c58ee2bd1d4dbafeb333dfb732420eb582c7fa7f67ee382ddd11d18",
+    "scripts/g01b/common.py": "8f41c8f46354cc10fc57dbf02db0c5f03dc535c3ca64dea898b160b5436d4509",
+    "scripts/g01b/package.py": "a55da2db0b70b37cab00f72516dceccc068d0905ec0eabba28386efce624161b",
+    "scripts/g01b/prepare.py": "19efb6243060c57eb547ffb4bec2f7062be17b2a0c1fecc135b858928cbc8e68",
+    "scripts/g01b/review.py": "c88c7475938ce7f2c012fa43d99d8f6d0d5da6885b742b9d774b4036e8c4cd1d",
+    "scripts/g01b/trace.py": "802780790a51e1e169b8326527d6d5beec7d5f9595384ea6b0c6c12269207a72",
+    "scripts/g01b/__init__.py": "89019a338764d6ac69b5a666a2b8468de9a2f92d9c93f2e1d5e5a0687e5cb881",
+    "scripts/g01b/__main__.py": "4dd407804e8d61be0117b94730267544f8b3f0db4dd164d66236c58297aa6151"
+  }
+}

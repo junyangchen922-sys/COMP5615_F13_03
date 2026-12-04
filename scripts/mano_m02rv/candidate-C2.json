@@ -1,0 +1,7 @@
+{
+  "reason": "C1 overfitting produced34227 cubic segments and a blank Qt image. Reject C1. Restrict revised candidate to original small-path problem; large curves exactly use B settings.",
+  "changes": "Only tiny protected contours attempt bounded periodic cubics: native error0.2, sigma<=0.12, sampling scale0.5. All large boundaries and fit settings equal B. Same original binary and gray.",
+  "not_adopted_until_render_and_structure_checks": true,
+  "configs_total_C": 2,
+  "no_more_parameter_search": true
+}

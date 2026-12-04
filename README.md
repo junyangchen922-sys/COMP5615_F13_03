@@ -1,5 +1,7 @@
 # Fingerspelling Asset Generator v2.0
 
+> **Portfolio copy:** This is a snapshot of a team University of Sydney project. The original Git history is not included in this ZIP-based copy; its single import commit and GitHub contributor count do not represent the team's contributions. Historical reports, meeting notes, sample images, and the Windows installer bundle were omitted from this public source copy. Some historical packaging instructions below refer to those omitted files.
+
 v2.0 provides a Linux-tested desktop workspace for video and photo inputs,
 editable MediaPipe skeletons and MANO hand models, AI-assisted illustration,
 and static or animated asset export. See the [v2.0 release notes](docs/releases/v2.0.md)
@@ -445,9 +447,8 @@ packages. Their controls can differ from the source Demo documented here.
 
 A v1.1 installer requires a separate build and verification on its target machine;
 this README does not announce one. For current source usage and project history,
-see the [v1.1 workflow guide](docs/demo/DEMO_V1_1.md),
-[v1.0 record](docs/demo/DEMO_V1_0.md) and
-[v1.1 cleanup record](docs/archive/DEMO_V1_1_CLEANUP_2026-09-13.md).
+see the [v1.1 workflow guide](docs/demo/DEMO_V1_1.md) and
+[v1.0 record](docs/demo/DEMO_V1_0.md). The archived cleanup record is not included here.
 
 ## Troubleshooting
 

@@ -7,7 +7,7 @@ The tracked `releases/windows-x64/manifest.json` identifies six package parts
 totalling 274,300,883 bytes. Combined SHA-256:
 `e96ca8693ff8ac32c76e2a9cb0fbd202a32a4e5607d6df8c39a2f2f51ed2c99f`.
 Run `Run-Demo.cmd` from a complete Kaiyi checkout. Build reproduction is in
-[distribution notes](../../releases/windows-x64/README.md).
+historical distribution notes, which are not included in this source copy.
 
 Fresh observed checks:
 

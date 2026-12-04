@@ -215,8 +215,8 @@ The current package is built from source commit
 `Run-Demo.cmd` at the repository root. It includes Python, Qt/PyVista, models and
 schemas; no `.venv` setup is needed. Windows 11 x64 is the target platform.
 
-See the [root installation guide](../README.md#install-the-packaged-windows-demo)
-and [package manifest and reproduction notes](../releases/windows-x64/README.md).
+See the [root installation guide](../README.md#install-the-packaged-windows-demo).
+The historical package bundle and its manifest are not included in this source copy.
 To prepare without launching and run the automated probe:
 
 ```powershell
